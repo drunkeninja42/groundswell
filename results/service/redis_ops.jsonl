@@ -1,0 +1,4 @@
+{"op": "PING", "n": 1000, "p50_ms": 0.36, "p99_ms": 1.9, "server": "fakeredis 2.41 (bench.fake_redis)"}
+{"op": "bucket take (Lua)", "n": 1000, "p50_ms": 0.61, "p99_ms": 1.7, "server": "fakeredis 2.41 (bench.fake_redis)"}
+{"op": "PING", "n": 1000, "p50_ms": 0.18, "p99_ms": 0.51, "server": "Redis 8.12.1 (MSYS_NT-10.0-26300)"}
+{"op": "bucket take (Lua)", "n": 1000, "p50_ms": 0.26, "p99_ms": 0.39, "server": "Redis 8.12.1 (MSYS_NT-10.0-26300)"}

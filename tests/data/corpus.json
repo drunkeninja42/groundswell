@@ -1,0 +1,20 @@
+[
+ {
+  "key": "AIAYN",
+  "arxiv_id": "1706.03762v7",
+  "title": "Attention Is All You Need",
+  "file": "1706.03762v7.pdf"
+ },
+ {
+  "key": "MOSHI",
+  "arxiv_id": "2410.00037v1",
+  "title": "Moshi",
+  "file": "2410.00037v1.pdf"
+ },
+ {
+  "key": "HNET",
+  "arxiv_id": "2507.07955v2",
+  "title": "Dynamic Chunking (H-Net)",
+  "file": "2507.07955v2.pdf"
+ }
+]

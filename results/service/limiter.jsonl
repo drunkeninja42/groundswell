@@ -1,0 +1,4 @@
+{"mode": "private", "processes": 3, "seconds": 20, "per_minute": 600, "amount": 10, "granted": 2130, "allowed": 720, "server": "fakeredis 2.41 (bench.fake_redis)"}
+{"mode": "shared", "processes": 3, "seconds": 20, "per_minute": 600, "amount": 10, "granted": 710, "allowed": 720, "server": "fakeredis 2.41 (bench.fake_redis)"}
+{"mode": "private", "processes": 3, "seconds": 20, "per_minute": 600, "amount": 10, "granted": 2130, "allowed": 720, "server": "Redis 8.12.1 (MSYS_NT-10.0-26300)"}
+{"mode": "shared", "processes": 3, "seconds": 20, "per_minute": 600, "amount": 10, "granted": 720, "allowed": 720, "server": "Redis 8.12.1 (MSYS_NT-10.0-26300)"}

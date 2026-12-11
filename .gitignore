@@ -1,0 +1,19 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+
+# downloaded or rebuilt: see "Running it" in the README
+papers/
+data/embeddings_*.npy
+data/chunks_*.json
+data/shards/
+tests/data/embeddings_*.npy
+
+# run logs (the results themselves are committed)
+results/*.log
+results/service/logs/
+
+# portable Redis binaries (downloaded, not ours)
+tools/
+

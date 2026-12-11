@@ -1,0 +1,1802 @@
+[
+ {
+  "key": "AIAYN",
+  "arxiv_id": "1706.03762v7",
+  "title": "Attention Is All You Need",
+  "file": "1706.03762v7.pdf"
+ },
+ {
+  "key": "MOSHI",
+  "arxiv_id": "2410.00037v1",
+  "title": "Moshi",
+  "file": "2410.00037v1.pdf"
+ },
+ {
+  "key": "HNET",
+  "arxiv_id": "2507.07955v2",
+  "title": "Dynamic Chunking (H-Net)",
+  "file": "2507.07955v2.pdf"
+ },
+ {
+  "key": "P2507_13354",
+  "arxiv_id": "2507.13354v2",
+  "title": "Physical models realizing the transformer architecture of large language models",
+  "file": "2507.13354v2.pdf"
+ },
+ {
+  "key": "P2411_07602",
+  "arxiv_id": "2411.07602v2",
+  "title": "Circuit Complexity Bounds for RoPE-based Transformer Architecture",
+  "file": "2411.07602v2.pdf"
+ },
+ {
+  "key": "P2502_13721",
+  "arxiv_id": "2502.13721v1",
+  "title": "Learning Novel Transformer Architecture for Time-series Forecasting",
+  "file": "2502.13721v1.pdf"
+ },
+ {
+  "key": "P2003_02958",
+  "arxiv_id": "2003.02958v1",
+  "title": "EmpTransfo: A Multi-head Transformer Architecture for Creating Empathetic Dialog Systems",
+  "file": "2003.02958v1.pdf"
+ },
+ {
+  "key": "P2111_00830",
+  "arxiv_id": "2111.00830v2",
+  "title": "Deep Learning Transformer Architecture for Named Entity Recognition on Low Resourced Languages: State of the art results",
+  "file": "2111.00830v2.pdf"
+ },
+ {
+  "key": "P2103_04037",
+  "arxiv_id": "2103.04037v2",
+  "title": "Perspectives and Prospects on Transformer Architecture for Cross-Modal Tasks with Language and Vision",
+  "file": "2103.04037v2.pdf"
+ },
+ {
+  "key": "P1910_13634",
+  "arxiv_id": "1910.13634v1",
+  "title": "An Augmented Transformer Architecture for Natural Language Generation Tasks",
+  "file": "1910.13634v1.pdf"
+ },
+ {
+  "key": "P2005_03454",
+  "arxiv_id": "2005.03454v2",
+  "title": "Successfully Applying the Stabilized Lottery Ticket Hypothesis to the Transformer Architecture",
+  "file": "2005.03454v2.pdf"
+ },
+ {
+  "key": "P2211_02643",
+  "arxiv_id": "2211.02643v1",
+  "title": "A Transformer Architecture for Online Gesture Recognition of Mathematical Expressions",
+  "file": "2211.02643v1.pdf"
+ },
+ {
+  "key": "P2102_11402",
+  "arxiv_id": "2102.11402v1",
+  "title": "MixUp Training Leads to Reduced Overfitting and Improved Calibration for the Transformer Architecture",
+  "file": "2102.11402v1.pdf"
+ },
+ {
+  "key": "P2609_18565",
+  "arxiv_id": "2609.18565v1",
+  "title": "Variational Quantum Transformer Architecture for Synthetic Language Generation",
+  "file": "2609.18565v1.pdf"
+ },
+ {
+  "key": "P2004_00998",
+  "arxiv_id": "2004.00998v1",
+  "title": "DeepSumm -- Deep Code Summaries using Neural Transformer Architecture",
+  "file": "2004.00998v1.pdf"
+ },
+ {
+  "key": "P2410_08971",
+  "arxiv_id": "2410.08971v1",
+  "title": "Extra Global Attention Designation Using Keyword Detection in Sparse Transformer Architectures",
+  "file": "2410.08971v1.pdf"
+ },
+ {
+  "key": "P2405_01586",
+  "arxiv_id": "2405.01586v1",
+  "title": "Transfer Learning and Transformer Architecture for Financial Sentiment Analysis",
+  "file": "2405.01586v1.pdf"
+ },
+ {
+  "key": "P2311_12351",
+  "arxiv_id": "2311.12351v2",
+  "title": "Advancing Transformer Architecture in Long-Context Large Language Models: A Comprehensive Survey",
+  "file": "2311.12351v2.pdf"
+ },
+ {
+  "key": "P2105_03928",
+  "arxiv_id": "2105.03928v2",
+  "title": "Which transformer architecture fits my data? A vocabulary bottleneck in self-attention",
+  "file": "2105.03928v2.pdf"
+ },
+ {
+  "key": "P2503_18646",
+  "arxiv_id": "2503.18646v1",
+  "title": "ZeroLM: Data-Free Transformer Architecture Search for Language Models",
+  "file": "2503.18646v1.pdf"
+ },
+ {
+  "key": "P2303_17408",
+  "arxiv_id": "2303.17408v4",
+  "title": "P-Transformer: A Prompt-based Multimodal Transformer Architecture For Medical Tabular Data",
+  "file": "2303.17408v4.pdf"
+ },
+ {
+  "key": "P2607_17146",
+  "arxiv_id": "2607.17146v1",
+  "title": "The Geometry of Semantic Space: A Continuous Geometric Framework for the Transformer Architecture",
+  "file": "2607.17146v1.pdf"
+ },
+ {
+  "key": "P2604_07357",
+  "arxiv_id": "2604.07357v1",
+  "title": "Hybrid CNN-Transformer Architecture for Arabic Speech Emotion Recognition",
+  "file": "2604.07357v1.pdf"
+ },
+ {
+  "key": "P2502_02732",
+  "arxiv_id": "2502.02732v3",
+  "title": "Peri-LN: Revisiting Normalization Layer in the Transformer Architecture",
+  "file": "2502.02732v3.pdf"
+ },
+ {
+  "key": "P1905_01969",
+  "arxiv_id": "1905.01969v4",
+  "title": "Poly-encoders: Transformer Architectures and Pre-training Strategies for Fast and Accurate Multi-sentence Scoring",
+  "file": "1905.01969v4.pdf"
+ },
+ {
+  "key": "P2504_11942",
+  "arxiv_id": "2504.11942v1",
+  "title": "ADAT: Time-Series-Aware Adaptive Transformer Architecture for Sign Language Translation",
+  "file": "2504.11942v1.pdf"
+ },
+ {
+  "key": "P2507_00466",
+  "arxiv_id": "2507.00466v1",
+  "title": "Beat and Downbeat Tracking in Performance MIDI Using an End-to-End Transformer Architecture",
+  "file": "2507.00466v1.pdf"
+ },
+ {
+  "key": "P2603_09991",
+  "arxiv_id": "2603.09991v1",
+  "title": "PoultryLeX-Net: Domain-Adaptive Dual-Stream Transformer Architecture for Large-Scale Poultry Stakeholder Modeling",
+  "file": "2603.09991v1.pdf"
+ },
+ {
+  "key": "P2306_00708",
+  "arxiv_id": "2306.00708v1",
+  "title": "Boosting the Performance of Transformer Architectures for Semantic Textual Similarity",
+  "file": "2306.00708v1.pdf"
+ },
+ {
+  "key": "P2509_20577",
+  "arxiv_id": "2509.20577v1",
+  "title": "Dynamic Reasoning Chains through Depth-Specialized Mixture-of-Experts in Transformer Architectures",
+  "file": "2509.20577v1.pdf"
+ },
+ {
+  "key": "P2509_16542",
+  "arxiv_id": "2509.16542v1",
+  "title": "Mental Multi-class Classification on Social Media: Benchmarking Transformer Architectures against LSTM Models",
+  "file": "2509.16542v1.pdf"
+ },
+ {
+  "key": "P2408_14825",
+  "arxiv_id": "2408.14825v1",
+  "title": "From Rule-Based Models to Deep Learning Transformers Architectures for Natural Language Processing and Sign Language Translation Systems: Survey, Taxonomy and Performance Evaluation",
+  "file": "2408.14825v1.pdf"
+ },
+ {
+  "key": "P2307_07843",
+  "arxiv_id": "2307.07843v1",
+  "title": "Transformers are Universal Predictors",
+  "file": "2307.07843v1.pdf"
+ },
+ {
+  "key": "P2105_14669",
+  "arxiv_id": "2105.14669v1",
+  "title": "Memory-Efficient Differentiable Transformer Architecture Search",
+  "file": "2105.14669v1.pdf"
+ },
+ {
+  "key": "P2310_10930",
+  "arxiv_id": "2310.10930v1",
+  "title": "Enhanced Transformer Architecture for Natural Language Processing",
+  "file": "2310.10930v1.pdf"
+ },
+ {
+  "key": "P2109_02797",
+  "arxiv_id": "2109.02797v1",
+  "title": "Puzzle Solving without Search or Human Knowledge: An Unnatural Language Approach",
+  "file": "2109.02797v1.pdf"
+ },
+ {
+  "key": "P2002_04745",
+  "arxiv_id": "2002.04745v2",
+  "title": "On Layer Normalization in the Transformer Architecture",
+  "file": "2002.04745v2.pdf"
+ },
+ {
+  "key": "P2106_05822",
+  "arxiv_id": "2106.05822v1",
+  "title": "GroupBERT: Enhanced Transformer Architecture with Efficient Grouped Structures",
+  "file": "2106.05822v1.pdf"
+ },
+ {
+  "key": "P2005_14253",
+  "arxiv_id": "2005.14253v1",
+  "title": "Empirical Evaluation of Pretraining Strategies for Supervised Entity Linking",
+  "file": "2005.14253v1.pdf"
+ },
+ {
+  "key": "P2008_11970",
+  "arxiv_id": "2008.11970v1",
+  "title": "Improvement of a dedicated model for open domain persona-aware dialogue generation",
+  "file": "2008.11970v1.pdf"
+ },
+ {
+  "key": "P2310_05884",
+  "arxiv_id": "2310.05884v2",
+  "title": "A Meta-Learning Perspective on Transformers for Causal Language Modeling",
+  "file": "2310.05884v2.pdf"
+ },
+ {
+  "key": "P2404_09577",
+  "arxiv_id": "2404.09577v2",
+  "title": "Transformers, Contextualism, and Polysemy",
+  "file": "2404.09577v2.pdf"
+ },
+ {
+  "key": "P2406_16495",
+  "arxiv_id": "2406.16495v3",
+  "title": "OTCE: Hybrid SSM and Attention with Cross Domain Mixture of Experts to construct Observer-Thinker-Conceiver-Expresser",
+  "file": "2406.16495v3.pdf"
+ },
+ {
+  "key": "P2108_12275",
+  "arxiv_id": "2108.12275v1",
+  "title": "Can the Transformer Be Used as a Drop-in Replacement for RNNs in Text-Generating GANs?",
+  "file": "2108.12275v1.pdf"
+ },
+ {
+  "key": "P2102_07935",
+  "arxiv_id": "2102.07935v1",
+  "title": "Hierarchical Transformer-based Large-Context End-to-end ASR with Large-Context Knowledge Distillation",
+  "file": "2102.07935v1.pdf"
+ },
+ {
+  "key": "P2109_07152",
+  "arxiv_id": "2109.07152v1",
+  "title": "Incorporating Residual and Normalization Layers into Analysis of Masked Language Models",
+  "file": "2109.07152v1.pdf"
+ },
+ {
+  "key": "P2202_02093",
+  "arxiv_id": "2202.02093v2",
+  "title": "Temporal Attention for Language Models",
+  "file": "2202.02093v2.pdf"
+ },
+ {
+  "key": "P2104_00769",
+  "arxiv_id": "2104.00769v3",
+  "title": "Keyword Transformer: A Self-Attention Model for Keyword Spotting",
+  "file": "2104.00769v3.pdf"
+ },
+ {
+  "key": "P2402_19218",
+  "arxiv_id": "2402.19218v1",
+  "title": "Memory-Augmented Generative Adversarial Transformers",
+  "file": "2402.19218v1.pdf"
+ },
+ {
+  "key": "P2001_02674",
+  "arxiv_id": "2001.02674v5",
+  "title": "Streaming automatic speech recognition with the transformer model",
+  "file": "2001.02674v5.pdf"
+ },
+ {
+  "key": "P2102_06621",
+  "arxiv_id": "2102.06621v3",
+  "title": "Optimizing Inference Performance of Transformers on CPUs",
+  "file": "2102.06621v3.pdf"
+ },
+ {
+  "key": "P2109_04312",
+  "arxiv_id": "2109.04312v1",
+  "title": "MATE: Multi-view Attention for Table Transformer Efficiency",
+  "file": "2109.04312v1.pdf"
+ },
+ {
+  "key": "P2410_15578",
+  "arxiv_id": "2410.15578v1",
+  "title": "Generalized Probabilistic Attention Mechanism in Transformers",
+  "file": "2410.15578v1.pdf"
+ },
+ {
+  "key": "P2604_23615",
+  "arxiv_id": "2604.23615v1",
+  "title": "Applications of the Transformer Architecture in AI-Assisted English Reading Comprehension",
+  "file": "2604.23615v1.pdf"
+ },
+ {
+  "key": "P2007_01918",
+  "arxiv_id": "2007.01918v1",
+  "title": "Abstractive and mixed summarization for long-single documents",
+  "file": "2007.01918v1.pdf"
+ },
+ {
+  "key": "P2303_14234",
+  "arxiv_id": "2303.14234v1",
+  "title": "SIGMORPHON 2023 Shared Task of Interlinear Glossing: Baseline Model",
+  "file": "2303.14234v1.pdf"
+ },
+ {
+  "key": "P2202_11669",
+  "arxiv_id": "2202.11669v1",
+  "title": "Refining the state-of-the-art in Machine Translation, optimizing NMT for the JA <-> EN language pair by leveraging personal domain expertise",
+  "file": "2202.11669v1.pdf"
+ },
+ {
+  "key": "P2308_03660",
+  "arxiv_id": "2308.03660v1",
+  "title": "Detecting Spells in Fantasy Literature with a Transformer Based Artificial Intelligence",
+  "file": "2308.03660v1.pdf"
+ },
+ {
+  "key": "P2406_06366",
+  "arxiv_id": "2406.06366v2",
+  "title": "Symmetric Dot-Product Attention for Efficient Training of BERT Language Models",
+  "file": "2406.06366v2.pdf"
+ },
+ {
+  "key": "P2311_03792",
+  "arxiv_id": "2311.03792v1",
+  "title": "Character-Level Bangla Text-to-IPA Transcription Using Transformer Architecture with Sequence Alignment",
+  "file": "2311.03792v1.pdf"
+ },
+ {
+  "key": "P2505_10719",
+  "arxiv_id": "2505.10719v3",
+  "title": "Tracr-Injection: Distilling Algorithms into Pre-trained Language Models",
+  "file": "2505.10719v3.pdf"
+ },
+ {
+  "key": "P2006_03773",
+  "arxiv_id": "2006.03773v1",
+  "title": "Challenges and Thrills of Legal Arguments",
+  "file": "2006.03773v1.pdf"
+ },
+ {
+  "key": "P2310_17488",
+  "arxiv_id": "2310.17488v2",
+  "title": "LightLM: A Lightweight Deep and Narrow Language Model for Generative Recommendation",
+  "file": "2310.17488v2.pdf"
+ },
+ {
+  "key": "P2002_00741",
+  "arxiv_id": "2002.00741v1",
+  "title": "Déjà vu: A Contextualized Temporal Attention Mechanism for Sequential Recommendation",
+  "file": "2002.00741v1.pdf"
+ },
+ {
+  "key": "P1803_11407",
+  "arxiv_id": "1803.11407v2",
+  "title": "Fine-Grained Attention Mechanism for Neural Machine Translation",
+  "file": "1803.11407v2.pdf"
+ },
+ {
+  "key": "P2208_10247",
+  "arxiv_id": "2208.10247v1",
+  "title": "Generalized Attention Mechanism and Relative Position for Transformer",
+  "file": "2208.10247v1.pdf"
+ },
+ {
+  "key": "P1910_13114",
+  "arxiv_id": "1910.13114v2",
+  "title": "Contrastive Attention Mechanism for Abstractive Sentence Summarization",
+  "file": "1910.13114v2.pdf"
+ },
+ {
+  "key": "P2204_13353",
+  "arxiv_id": "2204.13353v1",
+  "title": "Attention Mechanism with Energy-Friendly Operations",
+  "file": "2204.13353v1.pdf"
+ },
+ {
+  "key": "P2508_17821",
+  "arxiv_id": "2508.17821v3",
+  "title": "Limitations of Normalization in Attention Mechanism",
+  "file": "2508.17821v3.pdf"
+ },
+ {
+  "key": "P2307_13365",
+  "arxiv_id": "2307.13365v3",
+  "title": "Pay Attention to What You Need",
+  "file": "2307.13365v3.pdf"
+ },
+ {
+  "key": "P1707_01378",
+  "arxiv_id": "1707.01378v4",
+  "title": "An Attention Mechanism for Answer Selection Using a Combined Global and Local View",
+  "file": "1707.01378v4.pdf"
+ },
+ {
+  "key": "P2209_03557",
+  "arxiv_id": "2209.03557v1",
+  "title": "Does Attention Mechanism Possess the Feature of Human Reading? A Perspective of Sentiment Classification Task",
+  "file": "2209.03557v1.pdf"
+ },
+ {
+  "key": "P2010_03766",
+  "arxiv_id": "2010.03766v1",
+  "title": "Improving Attention Mechanism with Query-Value Interaction",
+  "file": "2010.03766v1.pdf"
+ },
+ {
+  "key": "P2110_03879",
+  "arxiv_id": "2110.03879v1",
+  "title": "Explaining the Attention Mechanism of End-to-End Speech Recognition Using Decision Trees",
+  "file": "2110.03879v1.pdf"
+ },
+ {
+  "key": "P2407_01424",
+  "arxiv_id": "2407.01424v1",
+  "title": "A Global-Local Attention Mechanism for Relation Classification",
+  "file": "2407.01424v1.pdf"
+ },
+ {
+  "key": "P2105_03278",
+  "arxiv_id": "2105.03278v1",
+  "title": "A Multi-Size Neural Network with Attention Mechanism for Answer Selection",
+  "file": "2105.03278v1.pdf"
+ },
+ {
+  "key": "P2401_03591",
+  "arxiv_id": "2401.03591v2",
+  "title": "Text Classification Based on Knowledge Graphs and Improved Attention Mechanism",
+  "file": "2401.03591v2.pdf"
+ },
+ {
+  "key": "P1811_05544",
+  "arxiv_id": "1811.05544v1",
+  "title": "An Introductory Survey on Attention Mechanisms in NLP Problems",
+  "file": "1811.05544v1.pdf"
+ },
+ {
+  "key": "P2507_02666",
+  "arxiv_id": "2507.02666v1",
+  "title": "ASDA: Audio Spectrogram Differential Attention Mechanism for Self-Supervised Representation Learning",
+  "file": "2507.02666v1.pdf"
+ },
+ {
+  "key": "P2306_13596",
+  "arxiv_id": "2306.13596v4",
+  "title": "Max-Margin Token Selection in Attention Mechanism",
+  "file": "2306.13596v4.pdf"
+ },
+ {
+  "key": "P2101_11424",
+  "arxiv_id": "2101.11424v1",
+  "title": "geoGAT: Graph Model Based on Attention Mechanism for Geographic Text Classification",
+  "file": "2101.11424v1.pdf"
+ },
+ {
+  "key": "P1908_04899",
+  "arxiv_id": "1908.04899v2",
+  "title": "Aspect and Opinion Terms Extraction Using Double Embeddings and Attention Mechanism for Indonesian Hotel Reviews",
+  "file": "1908.04899v2.pdf"
+ },
+ {
+  "key": "P1810_07595",
+  "arxiv_id": "1810.07595v1",
+  "title": "An Analysis of Attention Mechanisms: The Case of Word Sense Disambiguation in Neural Machine Translation",
+  "file": "1810.07595v1.pdf"
+ },
+ {
+  "key": "P1705_08091",
+  "arxiv_id": "1705.08091v2",
+  "title": "Local Monotonic Attention Mechanism for End-to-End Speech and Language Processing",
+  "file": "1705.08091v2.pdf"
+ },
+ {
+  "key": "P2101_05056",
+  "arxiv_id": "2101.05056v1",
+  "title": "End-to-End Speaker Height and age estimation using Attention Mechanism with LSTM-RNN",
+  "file": "2101.05056v1.pdf"
+ },
+ {
+  "key": "P1601_01073",
+  "arxiv_id": "1601.01073v1",
+  "title": "Multi-Way, Multilingual Neural Machine Translation with a Shared Attention Mechanism",
+  "file": "1601.01073v1.pdf"
+ },
+ {
+  "key": "P2109_15153",
+  "arxiv_id": "2109.15153v1",
+  "title": "Multi-Modal Sarcasm Detection Based on Contrastive Attention Mechanism",
+  "file": "2109.15153v1.pdf"
+ },
+ {
+  "key": "P2009_12102",
+  "arxiv_id": "2009.12102v1",
+  "title": "Focus-Constrained Attention Mechanism for CVAE-based Response Generation",
+  "file": "2009.12102v1.pdf"
+ },
+ {
+  "key": "P2006_00697",
+  "arxiv_id": "2006.00697v3",
+  "title": "Translating Natural Language Instructions for Behavioral Robot Navigation with a Multi-Head Attention Mechanism",
+  "file": "2006.00697v3.pdf"
+ },
+ {
+  "key": "P1901_09492",
+  "arxiv_id": "1901.09492v1",
+  "title": "Neural Related Work Summarization with a Joint Context-driven Attention Mechanism",
+  "file": "1901.09492v1.pdf"
+ },
+ {
+  "key": "P2501_15630",
+  "arxiv_id": "2501.15630v2",
+  "title": "Quantum-Enhanced Attention Mechanism in NLP: A Hybrid Classical-Quantum Approach",
+  "file": "2501.15630v2.pdf"
+ },
+ {
+  "key": "P2004_13846",
+  "arxiv_id": "2004.13846v2",
+  "title": "Character-level Japanese Text Generation with Attention Mechanism for Chest Radiography Diagnosis",
+  "file": "2004.13846v2.pdf"
+ },
+ {
+  "key": "P1709_01189",
+  "arxiv_id": "1709.01189v1",
+  "title": "Satirical News Detection and Analysis using Attention Mechanism and Linguistic Features",
+  "file": "1709.01189v1.pdf"
+ },
+ {
+  "key": "P2011_11465",
+  "arxiv_id": "2011.11465v3",
+  "title": "Bi-ISCA: Bidirectional Inter-Sentence Contextual Attention Mechanism for Detecting Sarcasm in User Generated Noisy Short Text",
+  "file": "2011.11465v3.pdf"
+ },
+ {
+  "key": "P2207_00883",
+  "arxiv_id": "2207.00883v1",
+  "title": "Improving Transformer-based Conversational ASR by Inter-Sentential Attention Mechanism",
+  "file": "2207.00883v1.pdf"
+ },
+ {
+  "key": "P2211_02899",
+  "arxiv_id": "2211.02899v1",
+  "title": "Tri-Attention: Explicit Context-Aware Attention Mechanism for Natural Language Processing",
+  "file": "2211.02899v1.pdf"
+ },
+ {
+  "key": "P1902_00570",
+  "arxiv_id": "1902.00570v1",
+  "title": "Exploring attention mechanism for acoustic-based classification of speech utterances into system-directed and non-system-directed",
+  "file": "1902.00570v1.pdf"
+ },
+ {
+  "key": "P1904_10788",
+  "arxiv_id": "1904.10788v2",
+  "title": "Speech Emotion Recognition Using Multi-hop Attention Mechanism",
+  "file": "1904.10788v2.pdf"
+ },
+ {
+  "key": "P2309_11104",
+  "arxiv_id": "2309.11104v1",
+  "title": "AttentionMix: Data augmentation method that relies on BERT attention mechanism",
+  "file": "2309.11104v1.pdf"
+ },
+ {
+  "key": "P2504_05323",
+  "arxiv_id": "2504.05323v1",
+  "title": "Multi-Perspective Attention Mechanism for Bias-Aware Sequential Recommendation",
+  "file": "2504.05323v1.pdf"
+ },
+ {
+  "key": "P2104_11476",
+  "arxiv_id": "2104.11476v2",
+  "title": "Multimodal Fusion with BERT and Attention Mechanism for Fake News Detection",
+  "file": "2104.11476v2.pdf"
+ },
+ {
+  "key": "P2512_03377",
+  "arxiv_id": "2512.03377v2",
+  "title": "Nexus: Higher-Order Attention Mechanisms in Transformers",
+  "file": "2512.03377v2.pdf"
+ },
+ {
+  "key": "P1910_10288",
+  "arxiv_id": "1910.10288v2",
+  "title": "Location-Relative Attention Mechanisms For Robust Long-Form Speech Synthesis",
+  "file": "1910.10288v2.pdf"
+ },
+ {
+  "key": "P2103_05103",
+  "arxiv_id": "2103.05103v1",
+  "title": "Image Captioning using Multiple Transformers for Self-Attention Mechanism",
+  "file": "2103.05103v1.pdf"
+ },
+ {
+  "key": "P2502_15294",
+  "arxiv_id": "2502.15294v3",
+  "title": "Round Attention: A Novel Round-Level Attention Mechanism to Accelerate LLM Inference",
+  "file": "2502.15294v3.pdf"
+ },
+ {
+  "key": "P1807_00248",
+  "arxiv_id": "1807.00248v1",
+  "title": "A Shared Attention Mechanism for Interpretation of Neural Automatic Post-Editing Systems",
+  "file": "1807.00248v1.pdf"
+ },
+ {
+  "key": "P1804_04380",
+  "arxiv_id": "1804.04380v1",
+  "title": "Amobee at SemEval-2018 Task 1: GRU Neural Network with a CNN Attention Mechanism for Sentiment Classification",
+  "file": "1804.04380v1.pdf"
+ },
+ {
+  "key": "P1910_11263",
+  "arxiv_id": "1910.11263v1",
+  "title": "Conversational Emotion Analysis via Attention Mechanisms",
+  "file": "1910.11263v1.pdf"
+ },
+ {
+  "key": "P2203_01594",
+  "arxiv_id": "2203.01594v1",
+  "title": "A Deep Neural Framework for Image Caption Generation Using GRU-Based Attention Mechanism",
+  "file": "2203.01594v1.pdf"
+ },
+ {
+  "key": "P2408_04216",
+  "arxiv_id": "2408.04216v3",
+  "title": "Attention Mechanism and Context Modeling System for Text Mining Machine Translation",
+  "file": "2408.04216v3.pdf"
+ },
+ {
+  "key": "P1804_09949",
+  "arxiv_id": "1804.09949v1",
+  "title": "Pay Attention to Virality: understanding popularity of social media videos with the attention mechanism",
+  "file": "1804.09949v1.pdf"
+ },
+ {
+  "key": "P2406_00016",
+  "arxiv_id": "2406.00016v1",
+  "title": "Exploration of Attention Mechanism-Enhanced Deep Learning Models in the Mining of Medical Textual Data",
+  "file": "2406.00016v1.pdf"
+ },
+ {
+  "key": "P2505_22842",
+  "arxiv_id": "2505.22842v4",
+  "title": "Bayesian Attention Mechanism: A Probabilistic Framework for Positional Encoding and Context Length Extrapolation",
+  "file": "2505.22842v4.pdf"
+ },
+ {
+  "key": "P1710_00519",
+  "arxiv_id": "1710.00519v2",
+  "title": "Attentive Convolution: Equipping CNNs with RNN-style Attention Mechanisms",
+  "file": "1710.00519v2.pdf"
+ },
+ {
+  "key": "P2507_04117",
+  "arxiv_id": "2507.04117v1",
+  "title": "Relational inductive biases on attention mechanisms",
+  "file": "2507.04117v1.pdf"
+ },
+ {
+  "key": "P2503_18565",
+  "arxiv_id": "2503.18565v1",
+  "title": "Distil-xLSTM: Learning Attention Mechanisms through Recurrent Structures",
+  "file": "2503.18565v1.pdf"
+ },
+ {
+  "key": "P2412_09467",
+  "arxiv_id": "2412.09467v1",
+  "title": "Audios Don't Lie: Multi-Frequency Channel Attention Mechanism for Audio Deepfake Detection",
+  "file": "2412.09467v1.pdf"
+ },
+ {
+  "key": "P2204_04667",
+  "arxiv_id": "2204.04667v2",
+  "title": "Linear Complexity Randomized Self-attention Mechanism",
+  "file": "2204.04667v2.pdf"
+ },
+ {
+  "key": "P2409_15576",
+  "arxiv_id": "2409.15576v1",
+  "title": "Optimizing News Text Classification with Bi-LSTM and Attention Mechanism for Efficient Data Processing",
+  "file": "2409.15576v1.pdf"
+ },
+ {
+  "key": "P2405_00522",
+  "arxiv_id": "2405.00522v1",
+  "title": "DAM: A Universal Dual Attention Mechanism for Multimodal Timeseries Cryptocurrency Trend Forecasting",
+  "file": "2405.00522v1.pdf"
+ },
+ {
+  "key": "P1910_06748",
+  "arxiv_id": "1910.06748v1",
+  "title": "Language Identification on Massive Datasets of Short Message using an Attention Mechanism CNN",
+  "file": "1910.06748v1.pdf"
+ },
+ {
+  "key": "P2206_02179",
+  "arxiv_id": "2206.02179v1",
+  "title": "A Simple Meta-learning Paradigm for Zero-shot Intent Classification with Mixture Attention Mechanism",
+  "file": "2206.02179v1.pdf"
+ },
+ {
+  "key": "P2310_13348",
+  "arxiv_id": "2310.13348v1",
+  "title": "Analyzing Cognitive Plausibility of Subword Tokenization",
+  "file": "2310.13348v1.pdf"
+ },
+ {
+  "key": "P2106_12672",
+  "arxiv_id": "2106.12672v3",
+  "title": "Charformer: Fast Character Transformers via Gradient-based Subword Tokenization",
+  "file": "2106.12672v3.pdf"
+ },
+ {
+  "key": "P2505_16868",
+  "arxiv_id": "2505.16868v1",
+  "title": "Comparative analysis of subword tokenization approaches for Indian languages",
+  "file": "2505.16868v1.pdf"
+ },
+ {
+  "key": "P2604_27263",
+  "arxiv_id": "2604.27263v2",
+  "title": "Decoupling the Benefits of Subword Tokenization for Language Model Training via Byte-level Simulation",
+  "file": "2604.27263v2.pdf"
+ },
+ {
+  "key": "P2404_13292",
+  "arxiv_id": "2404.13292v1",
+  "title": "Evaluating Subword Tokenization: Alien Subword Composition and OOV Generalization Challenge",
+  "file": "2404.13292v1.pdf"
+ },
+ {
+  "key": "P2410_17094",
+  "arxiv_id": "2410.17094v1",
+  "title": "Team Ryu's Submission to SIGMORPHON 2024 Shared Task on Subword Tokenization",
+  "file": "2410.17094v1.pdf"
+ },
+ {
+  "key": "P1810_10222",
+  "arxiv_id": "1810.10222v1",
+  "title": "Universal Language Model Fine-Tuning with Subword Tokenization for Polish",
+  "file": "1810.10222v1.pdf"
+ },
+ {
+  "key": "P2311_03928",
+  "arxiv_id": "2311.03928v1",
+  "title": "Improving Korean NLP Tasks with Linguistically Informed Subword Tokenization and Sub-character Decomposition",
+  "file": "2311.03928v1.pdf"
+ },
+ {
+  "key": "P2404_02421",
+  "arxiv_id": "2404.02421v2",
+  "title": "Revisiting subword tokenization: A case study on affixal negation in large language models",
+  "file": "2404.02421v2.pdf"
+ },
+ {
+  "key": "P2411_17669",
+  "arxiv_id": "2411.17669v1",
+  "title": "Linguistic Laws Meet Protein Sequences: A Comparative Analysis of Subword Tokenization Methods",
+  "file": "2411.17669v1.pdf"
+ },
+ {
+  "key": "P2309_12491",
+  "arxiv_id": "2309.12491v2",
+  "title": "Exploring the Impact of Training Data Distribution and Subword Tokenization on Gender Bias in Machine Translation",
+  "file": "2309.12491v2.pdf"
+ },
+ {
+  "key": "P2609_15991",
+  "arxiv_id": "2609.15991v2",
+  "title": "The Functionalizer: Lossless Functional Decomposition for Subword Tokenization",
+  "file": "2609.15991v2.pdf"
+ },
+ {
+  "key": "P2112_11479",
+  "arxiv_id": "2112.11479v4",
+  "title": "AtteSTNet -- An attention and subword tokenization based approach for code-switched text hate speech detection",
+  "file": "2112.11479v4.pdf"
+ },
+ {
+  "key": "P2601_04469",
+  "arxiv_id": "2601.04469v1",
+  "title": "SampoNLP: A Self-Referential Toolkit for Morphological Analysis of Subword Tokenizers",
+  "file": "2601.04469v1.pdf"
+ },
+ {
+  "key": "P2511_05324",
+  "arxiv_id": "2511.05324v1",
+  "title": "Evaluating Subword Tokenization Techniques for Bengali: A Benchmark Study with BengaliBPE",
+  "file": "2511.05324v1.pdf"
+ },
+ {
+  "key": "P2301_06736",
+  "arxiv_id": "2301.06736v1",
+  "title": "Syllable Subword Tokens for Open Vocabulary Speech Recognition in Malayalam",
+  "file": "2301.06736v1.pdf"
+ },
+ {
+  "key": "P2312_01306",
+  "arxiv_id": "2312.01306v1",
+  "title": "On Significance of Subword tokenization for Low Resource and Efficient Named Entity Recognition: A case study in Marathi",
+  "file": "2312.01306v1.pdf"
+ },
+ {
+  "key": "P2607_24276",
+  "arxiv_id": "2607.24276v1",
+  "title": "The Tokenizer Tax: Quantifying and Explaining the Cross-Lingual Cost of Subword Tokenization for Indian Languages",
+  "file": "2607.24276v1.pdf"
+ },
+ {
+  "key": "P1808_06226",
+  "arxiv_id": "1808.06226v1",
+  "title": "SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing",
+  "file": "1808.06226v1.pdf"
+ },
+ {
+  "key": "P2209_14281",
+  "arxiv_id": "2209.14281v2",
+  "title": "Multilingual Search with Subword TF-IDF",
+  "file": "2209.14281v2.pdf"
+ },
+ {
+  "key": "P2402_15010",
+  "arxiv_id": "2402.15010v2",
+  "title": "How Important Is Tokenization in French Medical Masked Language Models?",
+  "file": "2402.15010v2.pdf"
+ },
+ {
+  "key": "P2212_07284",
+  "arxiv_id": "2212.07284v1",
+  "title": "MANTa: Efficient Gradient-Based Tokenization for Robust End-to-End Language Modeling",
+  "file": "2212.07284v1.pdf"
+ },
+ {
+  "key": "P2204_04748",
+  "arxiv_id": "2204.04748v1",
+  "title": "Breaking Character: Are Subwords Good Enough for MRLs After All?",
+  "file": "2204.04748v1.pdf"
+ },
+ {
+  "key": "P2511_14696",
+  "arxiv_id": "2511.14696v1",
+  "title": "Subword Tokenization Strategies for Kurdish Word Embeddings",
+  "file": "2511.14696v1.pdf"
+ },
+ {
+  "key": "P2605_02270",
+  "arxiv_id": "2605.02270v2",
+  "title": "A Systematic Benchmark of Machine Transliteration Models for the Tajik-Farsi Language Pair: A Comparative Study from Rule-Based to Transformer Architectures",
+  "file": "2605.02270v2.pdf"
+ },
+ {
+  "key": "P2204_10815",
+  "arxiv_id": "2204.10815v1",
+  "title": "A Vocabulary-Free Multilingual Neural Tokenizer for End-to-End Task Learning",
+  "file": "2204.10815v1.pdf"
+ },
+ {
+  "key": "P2603_05883",
+  "arxiv_id": "2603.05883v1",
+  "title": "VerChol -- Grammar-First Tokenization for Agglutinative Languages",
+  "file": "2603.05883v1.pdf"
+ },
+ {
+  "key": "P2410_02283",
+  "arxiv_id": "2410.02283v1",
+  "title": "Morphological evaluation of subwords vocabulary used by BETO language model",
+  "file": "2410.02283v1.pdf"
+ },
+ {
+  "key": "P2603_16883",
+  "arxiv_id": "2603.16883v2",
+  "title": "Tokenization vs. Augmentation: A Systematic Study of Writer Variance in IMU-Based Online Handwriting Recognition",
+  "file": "2603.16883v2.pdf"
+ },
+ {
+  "key": "P2205_11490",
+  "arxiv_id": "2205.11490v3",
+  "title": "Local Byte Fusion for Neural Machine Translation",
+  "file": "2205.11490v3.pdf"
+ },
+ {
+  "key": "P2206_03352",
+  "arxiv_id": "2206.03352v1",
+  "title": "Searching for Optimal Subword Tokenization in Cross-domain NER",
+  "file": "2206.03352v1.pdf"
+ },
+ {
+  "key": "P2512_15586",
+  "arxiv_id": "2512.15586v2",
+  "title": "Bolmo: Byteifying the Next Generation of Language Models",
+  "file": "2512.15586v2.pdf"
+ },
+ {
+  "key": "P2504_10335",
+  "arxiv_id": "2504.10335v2",
+  "title": "MorphTok: Morphologically Grounded Tokenization for Indian Languages",
+  "file": "2504.10335v2.pdf"
+ },
+ {
+  "key": "P2601_18536",
+  "arxiv_id": "2601.18536v1",
+  "title": "Evaluating Morphological Plausibility of Subword Tokenization via Statistical Alignment with Morpho-Syntactic Features",
+  "file": "2601.18536v1.pdf"
+ },
+ {
+  "key": "P2506_07541",
+  "arxiv_id": "2506.07541v1",
+  "title": "Bit-level BPE: Below the byte boundary",
+  "file": "2506.07541v1.pdf"
+ },
+ {
+  "key": "P2404_00397",
+  "arxiv_id": "2404.00397v1",
+  "title": "An Analysis of BPE Vocabulary Trimming in Neural Machine Translation",
+  "file": "2404.00397v1.pdf"
+ },
+ {
+  "key": "P2306_07764",
+  "arxiv_id": "2306.07764v1",
+  "title": "Tokenization with Factorized Subword Encoding",
+  "file": "2306.07764v1.pdf"
+ },
+ {
+  "key": "P2310_17774",
+  "arxiv_id": "2310.17774v1",
+  "title": "Words, Subwords, and Morphemes: What Really Matters in the Surprisal-Reading Time Relationship?",
+  "file": "2310.17774v1.pdf"
+ },
+ {
+  "key": "P2503_14433",
+  "arxiv_id": "2503.14433v2",
+  "title": "Splintering Nonconcatenative Languages for Better Tokenization",
+  "file": "2503.14433v2.pdf"
+ },
+ {
+  "key": "P2504_02122",
+  "arxiv_id": "2504.02122v2",
+  "title": "Overcoming Vocabulary Constraints with Pixel-level Fallback",
+  "file": "2504.02122v2.pdf"
+ },
+ {
+  "key": "P2606_20993",
+  "arxiv_id": "2606.20993v1",
+  "title": "Phonemes to the Rescue: Multilingual Tokenization Based on International Phonetic Alphabet",
+  "file": "2606.20993v1.pdf"
+ },
+ {
+  "key": "P2306_01393",
+  "arxiv_id": "2306.01393v3",
+  "title": "Assessing the Importance of Frequency versus Compositionality for Subword-based Tokenization in NMT",
+  "file": "2306.01393v3.pdf"
+ },
+ {
+  "key": "P2609_31705",
+  "arxiv_id": "2609.31705v1",
+  "title": "MDL-Calibrated Significance-Gain Pair Encoding: Replication-Aware Automatic Stopping for Subword Tokenization",
+  "file": "2609.31705v1.pdf"
+ },
+ {
+  "key": "P2408_11443",
+  "arxiv_id": "2408.11443v1",
+  "title": "Distributional Properties of Subword Regularization",
+  "file": "2408.11443v1.pdf"
+ },
+ {
+  "key": "P2109_05772",
+  "arxiv_id": "2109.05772v1",
+  "title": "Wine is Not v i n. -- On the Compatibility of Tokenizations Across Languages",
+  "file": "2109.05772v1.pdf"
+ },
+ {
+  "key": "P2605_03696",
+  "arxiv_id": "2605.03696v1",
+  "title": "A Comprehensive Analysis of Tokenization and Self-Supervised Learning in End-to-End Automatic Speech Recognition applied on French Language",
+  "file": "2605.03696v1.pdf"
+ },
+ {
+  "key": "P2006_05014",
+  "arxiv_id": "2006.05014v2",
+  "title": "HausaMT v1.0: Towards English-Hausa Neural Machine Translation",
+  "file": "2006.05014v2.pdf"
+ },
+ {
+  "key": "P2410_11627",
+  "arxiv_id": "2410.11627v2",
+  "title": "Tokenization and Morphology in Multilingual Language Models: A Comparative Analysis of mT5 and ByT5",
+  "file": "2410.11627v2.pdf"
+ },
+ {
+  "key": "P2610_26225",
+  "arxiv_id": "2610.26225v1",
+  "title": "Rethinking BPE: Merge Selection as Model Selection",
+  "file": "2610.26225v1.pdf"
+ },
+ {
+  "key": "P2602_04241",
+  "arxiv_id": "2602.04241v2",
+  "title": "Tokenization and Morphological Fidelity in Uralic NLP: A Cross-Lingual Evaluation",
+  "file": "2602.04241v2.pdf"
+ },
+ {
+  "key": "P2011_08539",
+  "arxiv_id": "2011.08539v1",
+  "title": "MVP-BERT: Redesigning Vocabularies for Chinese BERT and Multi-Vocab Pretraining",
+  "file": "2011.08539v1.pdf"
+ },
+ {
+  "key": "P2311_07853",
+  "arxiv_id": "2311.07853v2",
+  "title": "Learning Mutually Informed Representations for Characters and Subwords",
+  "file": "2311.07853v2.pdf"
+ },
+ {
+  "key": "P2410_03568",
+  "arxiv_id": "2410.03568v1",
+  "title": "Towards Linguistically-Aware and Language-Independent Tokenization for Large Language Models (LLMs)",
+  "file": "2410.03568v1.pdf"
+ },
+ {
+  "key": "P2408_12430",
+  "arxiv_id": "2408.12430v1",
+  "title": "Positional Description for Numerical Normalization",
+  "file": "2408.12430v1.pdf"
+ },
+ {
+  "key": "P2402_14327",
+  "arxiv_id": "2402.14327v3",
+  "title": "Subobject-level Image Tokenization",
+  "file": "2402.14327v3.pdf"
+ },
+ {
+  "key": "P2601_02867",
+  "arxiv_id": "2601.02867v3",
+  "title": "Training with Subword Variants Delays Overfitting in Repeated-Data Language Modeling",
+  "file": "2601.02867v3.pdf"
+ },
+ {
+  "key": "P2601_05091",
+  "arxiv_id": "2601.05091v1",
+  "title": "Code-Mix Sentiment Analysis on Hinglish Tweets",
+  "file": "2601.05091v1.pdf"
+ },
+ {
+  "key": "P2306_16842",
+  "arxiv_id": "2306.16842v1",
+  "title": "Tokenization and the Noiseless Channel",
+  "file": "2306.16842v1.pdf"
+ },
+ {
+  "key": "P2608_27658",
+  "arxiv_id": "2608.27658v1",
+  "title": "When Tokenizers Fail: Byte-Level Chunking for Zero-Shot Transfer to Low-Resource Languages",
+  "file": "2608.27658v1.pdf"
+ },
+ {
+  "key": "P2102_10864",
+  "arxiv_id": "2102.10864v2",
+  "title": "Subword Pooling Makes a Difference",
+  "file": "2102.10864v2.pdf"
+ },
+ {
+  "key": "P2403_12408",
+  "arxiv_id": "2403.12408v1",
+  "title": "MSLM-S2ST: A Multitask Speech Language Model for Textless Speech-to-Speech Translation with Speaker Style Preservation",
+  "file": "2403.12408v1.pdf"
+ },
+ {
+  "key": "P2406_00976",
+  "arxiv_id": "2406.00976v2",
+  "title": "Generative Pre-trained Speech Language Model with Efficient Hierarchical Transformer",
+  "file": "2406.00976v2.pdf"
+ },
+ {
+  "key": "P2610_36911",
+  "arxiv_id": "2610.36911v1",
+  "title": "Developing a Speech Language Model for Basque",
+  "file": "2610.36911v1.pdf"
+ },
+ {
+  "key": "P2410_03007",
+  "arxiv_id": "2410.03007v1",
+  "title": "FastAdaSP: Multitask-Adapted Efficient Inference for Large Speech Language Model",
+  "file": "2410.03007v1.pdf"
+ },
+ {
+  "key": "P2605_29859",
+  "arxiv_id": "2605.29859v2",
+  "title": "MELD: Mel-Spectrogram-Based Speech Language Modeling with Discrete Latent Variables",
+  "file": "2605.29859v2.pdf"
+ },
+ {
+  "key": "P2502_15218",
+  "arxiv_id": "2502.15218v2",
+  "title": "ESPnet-SpeechLM: An Open Speech Language Model Toolkit",
+  "file": "2502.15218v2.pdf"
+ },
+ {
+  "key": "P2405_20410",
+  "arxiv_id": "2405.20410v1",
+  "title": "SeamlessExpressiveLM: Speech Language Model for Expressive Speech-to-Speech Translation with Chain-of-Thought",
+  "file": "2405.20410v1.pdf"
+ },
+ {
+  "key": "P2506_04518",
+  "arxiv_id": "2506.04518v3",
+  "title": "Towards Efficient Speech-Text Jointly Decoding within One Speech Language Model",
+  "file": "2506.04518v3.pdf"
+ },
+ {
+  "key": "P2406_03872",
+  "arxiv_id": "2406.03872v1",
+  "title": "BLSP-Emo: Towards Empathetic Large Speech-Language Models",
+  "file": "2406.03872v1.pdf"
+ },
+ {
+  "key": "P2506_17611",
+  "arxiv_id": "2506.17611v1",
+  "title": "OpusLM: A Family of Open Unified Speech Language Models",
+  "file": "2506.17611v1.pdf"
+ },
+ {
+  "key": "P2501_00805",
+  "arxiv_id": "2501.00805v1",
+  "title": "SLIDE: Integrating Speech Language Model with LLM for Spontaneous Spoken Dialogue Generation",
+  "file": "2501.00805v1.pdf"
+ },
+ {
+  "key": "P2509_15362",
+  "arxiv_id": "2509.15362v2",
+  "title": "Speech Language Models for Under-Represented Languages: Insights from Wolof",
+  "file": "2509.15362v2.pdf"
+ },
+ {
+  "key": "P2610_09321",
+  "arxiv_id": "2610.09321v1",
+  "title": "Dialect-Robust Speech Language Models with Synthetic Pseudo-Dialect Augmentation",
+  "file": "2610.09321v1.pdf"
+ },
+ {
+  "key": "P2607_02214",
+  "arxiv_id": "2607.02214v1",
+  "title": "Unlocking Speech-Text Compositional Powers: Instruction-Following Speech Language Models without Instruction Tuning",
+  "file": "2607.02214v1.pdf"
+ },
+ {
+  "key": "P2409_20007",
+  "arxiv_id": "2409.20007v2",
+  "title": "DeSTA2: Developing Instruction-Following Speech Language Model Without Speech Instruction-Tuning Data",
+  "file": "2409.20007v2.pdf"
+ },
+ {
+  "key": "P2505_13181",
+  "arxiv_id": "2505.13181v2",
+  "title": "Efficient Speech Language Modeling via Energy Distance in Continuous Latent Space",
+  "file": "2505.13181v2.pdf"
+ },
+ {
+  "key": "P2407_14875",
+  "arxiv_id": "2407.14875v1",
+  "title": "Seal: Advancing Speech Language Models to be Few-Shot Learners",
+  "file": "2407.14875v1.pdf"
+ },
+ {
+  "key": "P2507_20091",
+  "arxiv_id": "2507.20091v2",
+  "title": "ProsodyLM: Uncovering the Emerging Prosody Processing Capabilities in Speech Language Models",
+  "file": "2507.20091v2.pdf"
+ },
+ {
+  "key": "P2603_05299",
+  "arxiv_id": "2603.05299v2",
+  "title": "WavSLM: Single-Stream Speech Language Modeling via WavLM Distillation",
+  "file": "2603.05299v2.pdf"
+ },
+ {
+  "key": "P2410_04029",
+  "arxiv_id": "2410.04029v1",
+  "title": "SyllableLM: Learning Coarse Semantic Units for Speech Language Models",
+  "file": "2410.04029v1.pdf"
+ },
+ {
+  "key": "P2404_00685",
+  "arxiv_id": "2404.00685v2",
+  "title": "Scaling Properties of Speech Language Models",
+  "file": "2404.00685v2.pdf"
+ },
+ {
+  "key": "P2604_12928",
+  "arxiv_id": "2604.12928v3",
+  "title": "MoshiRAG: Asynchronous Knowledge Retrieval for Full-Duplex Speech Language Models",
+  "file": "2604.12928v3.pdf"
+ },
+ {
+  "key": "P2607_05365",
+  "arxiv_id": "2607.05365v1",
+  "title": "SPEARBench: A Benchmark for Naturalness Evaluation in Streaming Speech-to-Speech Language Models",
+  "file": "2607.05365v1.pdf"
+ },
+ {
+  "key": "P2604_11096",
+  "arxiv_id": "2604.11096v1",
+  "title": "Efficient Training for Cross-lingual Speech Language Models",
+  "file": "2604.11096v1.pdf"
+ },
+ {
+  "key": "P2509_18570",
+  "arxiv_id": "2509.18570v1",
+  "title": "HarmoniFuse: A Component-Selective and Prompt-Adaptive Framework for Multi-Task Speech Language Modeling",
+  "file": "2509.18570v1.pdf"
+ },
+ {
+  "key": "P2502_15814",
+  "arxiv_id": "2502.15814v2",
+  "title": "Slamming: Training a Speech Language Model on One GPU in a Day",
+  "file": "2502.15814v2.pdf"
+ },
+ {
+  "key": "P2412_01078",
+  "arxiv_id": "2412.01078v2",
+  "title": "Advancing Speech Language Models by Scaling Supervised Fine-Tuning with Over 60,000 Hours of Synthetic Speech Dialogue Data",
+  "file": "2412.01078v2.pdf"
+ },
+ {
+  "key": "P2305_13009",
+  "arxiv_id": "2305.13009v3",
+  "title": "Textually Pretrained Speech Language Models",
+  "file": "2305.13009v3.pdf"
+ },
+ {
+  "key": "P2610_06956",
+  "arxiv_id": "2610.06956v1",
+  "title": "EMODE: Dynamic Para-Semantic Experts for Emotion-Aware Speech Language Modeling",
+  "file": "2610.06956v1.pdf"
+ },
+ {
+  "key": "P2508_08095",
+  "arxiv_id": "2508.08095v1",
+  "title": "Dual Information Speech Language Models for Emotional Conversations",
+  "file": "2508.08095v1.pdf"
+ },
+ {
+  "key": "P2410_03751",
+  "arxiv_id": "2410.03751v4",
+  "title": "Recent Advances in Speech Language Models: A Survey",
+  "file": "2410.03751v4.pdf"
+ },
+ {
+  "key": "P2305_14838",
+  "arxiv_id": "2305.14838v2",
+  "title": "ComSL: A Composite Speech-Language Model for End-to-End Speech-to-Text Translation",
+  "file": "2305.14838v2.pdf"
+ },
+ {
+  "key": "P2607_10162",
+  "arxiv_id": "2607.10162v2",
+  "title": "Hearing Like Humans? Sound Symbolism and Perceptual Alignment in Speech Language Models",
+  "file": "2607.10162v2.pdf"
+ },
+ {
+  "key": "P2507_07803",
+  "arxiv_id": "2507.07803v2",
+  "title": "StreamUni: Achieving Streaming Speech Translation with a Unified Large Speech-Language Model",
+  "file": "2507.07803v2.pdf"
+ },
+ {
+  "key": "P2406_18871",
+  "arxiv_id": "2406.18871v1",
+  "title": "DeSTA: Enhancing Speech Language Models through Descriptive Speech-Text Alignment",
+  "file": "2406.18871v1.pdf"
+ },
+ {
+  "key": "P2606_22473",
+  "arxiv_id": "2606.22473v2",
+  "title": "Interleaved Speech Language Models Latently Work In Text",
+  "file": "2606.22473v2.pdf"
+ },
+ {
+  "key": "P2508_07273",
+  "arxiv_id": "2508.07273v1",
+  "title": "Incorporating Contextual Paralinguistic Understanding in Large Speech-Language Models",
+  "file": "2508.07273v1.pdf"
+ },
+ {
+  "key": "P2505_17446",
+  "arxiv_id": "2505.17446v2",
+  "title": "Exploring the Effect of Segmentation and Vocabulary Size on Speech Tokenization for Speech Language Models",
+  "file": "2505.17446v2.pdf"
+ },
+ {
+  "key": "P2501_03711",
+  "arxiv_id": "2501.03711v1",
+  "title": "Unsupervised Speech Segmentation: A General Approach Using Speech Language Models",
+  "file": "2501.03711v1.pdf"
+ },
+ {
+  "key": "P2403_12402",
+  "arxiv_id": "2403.12402v1",
+  "title": "An Empirical Study of Speech Language Models for Prompt-Conditioned Speech Synthesis",
+  "file": "2403.12402v1.pdf"
+ },
+ {
+  "key": "P2509_05359",
+  "arxiv_id": "2509.05359v1",
+  "title": "An Empirical Analysis of Discrete Unit Representations in Speech Language Modeling Pre-training",
+  "file": "2509.05359v1.pdf"
+ },
+ {
+  "key": "P2505_15670",
+  "arxiv_id": "2505.15670v4",
+  "title": "SALM-Duplex: Efficient and Direct Duplex Modeling for Speech-to-Speech Language Model",
+  "file": "2505.15670v4.pdf"
+ },
+ {
+  "key": "P2609_33204",
+  "arxiv_id": "2609.33204v1",
+  "title": "Turning Speech Language Models into Multilingual Listeners",
+  "file": "2609.33204v1.pdf"
+ },
+ {
+  "key": "P2412_17048",
+  "arxiv_id": "2412.17048v2",
+  "title": "Why Do Speech Language Models Fail to Generate Semantically Coherent Outputs? A Modality Evolving Perspective",
+  "file": "2412.17048v2.pdf"
+ },
+ {
+  "key": "P2606_10581",
+  "arxiv_id": "2606.10581v3",
+  "title": "ParaBridge: Bridging Paralinguistic Perception and Dialogue Behavior in Speech Language Models",
+  "file": "2606.10581v3.pdf"
+ },
+ {
+  "key": "P2604_10065",
+  "arxiv_id": "2604.10065v1",
+  "title": "ASPIRin: Action Space Projection for Interactivity-Optimized Reinforcement Learning in Full-Duplex Speech Language Models",
+  "file": "2604.10065v1.pdf"
+ },
+ {
+  "key": "P2509_26276",
+  "arxiv_id": "2509.26276v1",
+  "title": "Optimizing Speech Language Models for Acoustic Consistency",
+  "file": "2509.26276v1.pdf"
+ },
+ {
+  "key": "P2603_07599",
+  "arxiv_id": "2603.07599v1",
+  "title": "StyleBench: Evaluating Speech Language Models on Conversational Speaking Style Control",
+  "file": "2603.07599v1.pdf"
+ },
+ {
+  "key": "P2306_07691",
+  "arxiv_id": "2306.07691v2",
+  "title": "StyleTTS 2: Towards Human-Level Text-to-Speech through Style Diffusion and Adversarial Training with Large Speech Language Models",
+  "file": "2306.07691v2.pdf"
+ },
+ {
+  "key": "P2506_00975",
+  "arxiv_id": "2506.00975v4",
+  "title": "NTPP: Generative Speech Language Modeling for Dual-Channel Spoken Dialogue via Next-Token-Pair Prediction",
+  "file": "2506.00975v4.pdf"
+ },
+ {
+  "key": "P2511_10262",
+  "arxiv_id": "2511.10262v3",
+  "title": "MTR-DuplexBench: Towards a Comprehensive Evaluation of Multi-Round Conversations for Full-Duplex Speech Language Models",
+  "file": "2511.10262v3.pdf"
+ },
+ {
+  "key": "P2509_14882",
+  "arxiv_id": "2509.14882v2",
+  "title": "Llama-Mimi: Exploring the Limits of Flattened Speech Language Modeling",
+  "file": "2509.14882v2.pdf"
+ },
+ {
+  "key": "P2410_09230",
+  "arxiv_id": "2410.09230v3",
+  "title": "Improving Semantic Understanding in Speech Language Models via Brain-tuning",
+  "file": "2410.09230v3.pdf"
+ },
+ {
+  "key": "P2601_04638",
+  "arxiv_id": "2601.04638v2",
+  "title": "SpeechMedAssist: Efficiently and Effectively Adapting Speech Language Models for Medical Consultation",
+  "file": "2601.04638v2.pdf"
+ },
+ {
+  "key": "P2610_01560",
+  "arxiv_id": "2610.01560v2",
+  "title": "AURAL: Adaptive Latent Reasoning with Joint Chunk for Speech Language Models",
+  "file": "2610.01560v2.pdf"
+ },
+ {
+  "key": "P2510_01157",
+  "arxiv_id": "2510.01157v4",
+  "title": "Where Do Backdoors Live? A Component-Level Analysis of Backdoor Propagation in Speech Language Models",
+  "file": "2510.01157v4.pdf"
+ },
+ {
+  "key": "P2604_06356",
+  "arxiv_id": "2604.06356v1",
+  "title": "In-Context Learning in Speech Language Models: Analyzing the Role of Acoustic Features, Linguistic Structure, and Induction Heads",
+  "file": "2604.06356v1.pdf"
+ },
+ {
+  "key": "P2608_06409",
+  "arxiv_id": "2608.06409v1",
+  "title": "Separating Decision-Rule Misalignment from Readout-Coverage Limitations in Speech Language Models",
+  "file": "2608.06409v1.pdf"
+ },
+ {
+  "key": "P2510_22758",
+  "arxiv_id": "2510.22758v2",
+  "title": "EchoMind: An Interrelated Multi-level Benchmark for Evaluating Empathetic Speech Language Models",
+  "file": "2510.22758v2.pdf"
+ },
+ {
+  "key": "P2507_14815",
+  "arxiv_id": "2507.14815v2",
+  "title": "FastLongSpeech: Enhancing Large Speech-Language Models for Efficient Long-Speech Processing",
+  "file": "2507.14815v2.pdf"
+ },
+ {
+  "key": "P2509_01390",
+  "arxiv_id": "2509.01390v1",
+  "title": "Analysing the Language of Neural Audio Codecs",
+  "file": "2509.01390v1.pdf"
+ },
+ {
+  "key": "P2606_06743",
+  "arxiv_id": "2606.06743v1",
+  "title": "HybridCodec: Fast Dual-Stream, Semantically Enhanced Neural Audio Codec",
+  "file": "2606.06743v1.pdf"
+ },
+ {
+  "key": "P2607_26350",
+  "arxiv_id": "2607.26350v1",
+  "title": "Dissecting Sensitivity to Training Language in Self-Supervised Speech Learning Using Neural Audio Codec Tokens",
+  "file": "2607.26350v1.pdf"
+ },
+ {
+  "key": "P2608_31037",
+  "arxiv_id": "2608.31037v1",
+  "title": "Language-Statistical Analysis of Neural Audio Codec Tokens Across Architectures, Corpora, and Noise Conditions",
+  "file": "2608.31037v1.pdf"
+ },
+ {
+  "key": "P2603_14035",
+  "arxiv_id": "2603.14035v1",
+  "title": "Probing neural audio codecs for distinctions among English nuclear tunes",
+  "file": "2603.14035v1.pdf"
+ },
+ {
+  "key": "P2610_00154",
+  "arxiv_id": "2610.00154v1",
+  "title": "How Robust Are Neural Audio Codecs for African Speech? A Multi-Task Benchmark and the Limits of Perceptual Quality",
+  "file": "2610.00154v1.pdf"
+ },
+ {
+  "key": "P2409_12117",
+  "arxiv_id": "2409.12117v1",
+  "title": "Low Frame-rate Speech Codec: a Codec Designed for Fast High-quality Speech LLM Training and Inference",
+  "file": "2409.12117v1.pdf"
+ },
+ {
+  "key": "P2301_02111",
+  "arxiv_id": "2301.02111v1",
+  "title": "Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers",
+  "file": "2301.02111v1.pdf"
+ },
+ {
+  "key": "P2304_09116",
+  "arxiv_id": "2304.09116v3",
+  "title": "NaturalSpeech 2: Latent Diffusion Models are Natural and Zero-Shot Speech and Singing Synthesizers",
+  "file": "2304.09116v3.pdf"
+ },
+ {
+  "key": "P2608_00011",
+  "arxiv_id": "2608.00011v1",
+  "title": "DLLM-TTS: Block Discrete Diffusion Language Model for Text-to-Speech Synthesis",
+  "file": "2608.00011v1.pdf"
+ },
+ {
+  "key": "P2410_04383",
+  "arxiv_id": "2410.04383v1",
+  "title": "BrainCodec: Neural fMRI codec for the decoding of cognitive brain states",
+  "file": "2410.04383v1.pdf"
+ },
+ {
+  "key": "P2511_16639",
+  "arxiv_id": "2511.16639v1",
+  "title": "Codec2Vec: Self-Supervised Speech Representation Learning Using Neural Speech Codecs",
+  "file": "2511.16639v1.pdf"
+ },
+ {
+  "key": "P2410_24177",
+  "arxiv_id": "2410.24177v1",
+  "title": "DC-Spin: A Speaker-invariant Speech Tokenizer for Spoken Language Models",
+  "file": "2410.24177v1.pdf"
+ },
+ {
+  "key": "P2410_22448",
+  "arxiv_id": "2410.22448v1",
+  "title": "A Closer Look at Neural Codec Resynthesis: Bridging the Gap between Codec and Waveform Generation",
+  "file": "2410.22448v1.pdf"
+ },
+ {
+  "key": "P2602_06180",
+  "arxiv_id": "2602.06180v1",
+  "title": "STACodec: Semantic Token Assignment for Balancing Acoustic Fidelity and Semantic Information in Audio Codecs",
+  "file": "2602.06180v1.pdf"
+ },
+ {
+  "key": "P2501_06320",
+  "arxiv_id": "2501.06320v1",
+  "title": "TTS-Transducer: End-to-End Speech Synthesis with Neural Transducer",
+  "file": "2501.06320v1.pdf"
+ },
+ {
+  "key": "P2606_04418",
+  "arxiv_id": "2606.04418v1",
+  "title": "CleanCodec: Efficient and Robust Speech Tokenization via Perceptually Guided Encoding",
+  "file": "2606.04418v1.pdf"
+ },
+ {
+  "key": "P2603_16914",
+  "arxiv_id": "2603.16914v1",
+  "title": "Quantizer-Aware Hierarchical Neural Codec Modeling for Speech Deepfake Detection",
+  "file": "2603.16914v1.pdf"
+ },
+ {
+  "key": "P2606_14820",
+  "arxiv_id": "2606.14820v1",
+  "title": "Spectro-Temporal Interference Confounds Phase Encoding in Spatial Audio Foundation Models",
+  "file": "2606.14820v1.pdf"
+ },
+ {
+  "key": "P2601_11141",
+  "arxiv_id": "2601.11141v1",
+  "title": "FlashLabs Chroma 1.0: A Real-Time End-to-End Spoken Dialogue Model with Personalized Voice Cloning",
+  "file": "2601.11141v1.pdf"
+ },
+ {
+  "key": "P2610_35432",
+  "arxiv_id": "2610.35432v1",
+  "title": "Probing the phon* representations of the Mimi codebooks",
+  "file": "2610.35432v1.pdf"
+ },
+ {
+  "key": "P2406_07855",
+  "arxiv_id": "2406.07855v1",
+  "title": "VALL-E R: Robust and Efficient Zero-Shot Text-to-Speech Synthesis via Monotonic Alignment",
+  "file": "2406.07855v1.pdf"
+ },
+ {
+  "key": "P2401_02839",
+  "arxiv_id": "2401.02839v1",
+  "title": "Pheme: Efficient and Conversational Speech Generation",
+  "file": "2401.02839v1.pdf"
+ },
+ {
+  "key": "P2609_17509",
+  "arxiv_id": "2609.17509v1",
+  "title": "LACE: Layer-Wise Compression for Dynamic Frame Rate Codecs",
+  "file": "2609.17509v1.pdf"
+ },
+ {
+  "key": "P2411_18583",
+  "arxiv_id": "2411.18583v1",
+  "title": "Automated Literature Review Using NLP Techniques and LLM-Based Retrieval-Augmented Generation",
+  "file": "2411.18583v1.pdf"
+ },
+ {
+  "key": "P2502_00306",
+  "arxiv_id": "2502.00306v2",
+  "title": "Riddle Me This! Stealthy Membership Inference for Retrieval-Augmented Generation",
+  "file": "2502.00306v2.pdf"
+ },
+ {
+  "key": "P2510_22344",
+  "arxiv_id": "2510.22344v1",
+  "title": "FAIR-RAG: Faithful Adaptive Iterative Refinement for Retrieval-Augmented Generation",
+  "file": "2510.22344v1.pdf"
+ },
+ {
+  "key": "P2503_16581",
+  "arxiv_id": "2503.16581v1",
+  "title": "Investigating Retrieval-Augmented Generation in Quranic Studies: A Study of 13 Open-Source Large Language Models",
+  "file": "2503.16581v1.pdf"
+ },
+ {
+  "key": "P2502_01113",
+  "arxiv_id": "2502.01113v3",
+  "title": "GFM-RAG: Graph Foundation Model for Retrieval Augmented Generation",
+  "file": "2502.01113v3.pdf"
+ },
+ {
+  "key": "P2607_01852",
+  "arxiv_id": "2607.01852v1",
+  "title": "Evaluating Chunking Strategies for Retrieval-Augmented Generation on Academic Texts",
+  "file": "2607.01852v1.pdf"
+ },
+ {
+  "key": "P2406_13249",
+  "arxiv_id": "2406.13249v2",
+  "title": "R^2AG: Incorporating Retrieval Information into Retrieval Augmented Generation",
+  "file": "2406.13249v2.pdf"
+ },
+ {
+  "key": "P2305_06983",
+  "arxiv_id": "2305.06983v2",
+  "title": "Active Retrieval Augmented Generation",
+  "file": "2305.06983v2.pdf"
+ },
+ {
+  "key": "P2409_13707",
+  "arxiv_id": "2409.13707v1",
+  "title": "Retrieval Augmented Generation-Based Incident Resolution Recommendation System for IT Support",
+  "file": "2409.13707v1.pdf"
+ },
+ {
+  "key": "P2312_07796",
+  "arxiv_id": "2312.07796v1",
+  "title": "Harnessing Retrieval-Augmented Generation (RAG) for Uncovering Knowledge Gaps",
+  "file": "2312.07796v1.pdf"
+ },
+ {
+  "key": "P2501_15915",
+  "arxiv_id": "2501.15915v1",
+  "title": "Parametric Retrieval Augmented Generation",
+  "file": "2501.15915v1.pdf"
+ },
+ {
+  "key": "P2403_15450",
+  "arxiv_id": "2403.15450v1",
+  "title": "Loops On Retrieval Augmented Generation (LoRAG)",
+  "file": "2403.15450v1.pdf"
+ },
+ {
+  "key": "P2307_06985",
+  "arxiv_id": "2307.06985v10",
+  "title": "Retrieval Augmented Generation using Engineering Design Knowledge",
+  "file": "2307.06985v10.pdf"
+ },
+ {
+  "key": "P2401_15884",
+  "arxiv_id": "2401.15884v3",
+  "title": "Corrective Retrieval Augmented Generation",
+  "file": "2401.15884v3.pdf"
+ },
+ {
+  "key": "P2508_03553",
+  "arxiv_id": "2508.03553v1",
+  "title": "MultiRAG: A Knowledge-guided Framework for Mitigating Hallucination in Multi-source Retrieval Augmented Generation",
+  "file": "2508.03553v1.pdf"
+ },
+ {
+  "key": "P2602_10271",
+  "arxiv_id": "2602.10271v3",
+  "title": "MLDocRAG: Multimodal Long-Context Document Retrieval Augmented Generation",
+  "file": "2602.10271v3.pdf"
+ },
+ {
+  "key": "P2603_16169",
+  "arxiv_id": "2603.16169v1",
+  "title": "Open-Source Reproduction and Explainability Analysis of Corrective Retrieval Augmented Generation",
+  "file": "2603.16169v1.pdf"
+ },
+ {
+  "key": "P2506_21931",
+  "arxiv_id": "2506.21931v2",
+  "title": "ARAG: Agentic Retrieval Augmented Generation for Personalized Recommendation",
+  "file": "2506.21931v2.pdf"
+ },
+ {
+  "key": "P2502_06864",
+  "arxiv_id": "2502.06864v1",
+  "title": "Knowledge Graph-Guided Retrieval Augmented Generation",
+  "file": "2502.06864v1.pdf"
+ },
+ {
+  "key": "P2403_00820",
+  "arxiv_id": "2403.00820v1",
+  "title": "Retrieval Augmented Generation Systems: Automatic Dataset Creation, Evaluation and Boolean Agent Setup",
+  "file": "2403.00820v1.pdf"
+ },
+ {
+  "key": "P2509_21237",
+  "arxiv_id": "2509.21237v1",
+  "title": "Query-Centric Graph Retrieval Augmented Generation",
+  "file": "2509.21237v1.pdf"
+ },
+ {
+  "key": "P2309_15217",
+  "arxiv_id": "2309.15217v2",
+  "title": "Ragas: Automated Evaluation of Retrieval Augmented Generation",
+  "file": "2309.15217v2.pdf"
+ },
+ {
+  "key": "P2411_11895",
+  "arxiv_id": "2411.11895v1",
+  "title": "Deploying Large Language Models With Retrieval Augmented Generation",
+  "file": "2411.11895v1.pdf"
+ },
+ {
+  "key": "P2603_04647",
+  "arxiv_id": "2603.04647v1",
+  "title": "Coordinated Semantic Alignment and Evidence Constraints for Retrieval-Augmented Generation with Large Language Models",
+  "file": "2603.04647v1.pdf"
+ },
+ {
+  "key": "P2403_10081",
+  "arxiv_id": "2403.10081v3",
+  "title": "DRAGIN: Dynamic Retrieval Augmented Generation based on the Information Needs of Large Language Models",
+  "file": "2403.10081v3.pdf"
+ },
+ {
+  "key": "P2405_19893",
+  "arxiv_id": "2405.19893v1",
+  "title": "Similarity is Not All You Need: Endowing Retrieval Augmented Generation with Multi Layered Thoughts",
+  "file": "2405.19893v1.pdf"
+ },
+ {
+  "key": "P2504_08748",
+  "arxiv_id": "2504.08748v1",
+  "title": "A Survey of Multimodal Retrieval-Augmented Generation",
+  "file": "2504.08748v1.pdf"
+ },
+ {
+  "key": "P2411_02832",
+  "arxiv_id": "2411.02832v2",
+  "title": "PersianRAG: A Retrieval-Augmented Generation System for Persian Language",
+  "file": "2411.02832v2.pdf"
+ },
+ {
+  "key": "P2406_14162",
+  "arxiv_id": "2406.14162v4",
+  "title": "DIRAS: Efficient LLM Annotation of Document Relevance in Retrieval Augmented Generation",
+  "file": "2406.14162v4.pdf"
+ },
+ {
+  "key": "P2507_16826",
+  "arxiv_id": "2507.16826v1",
+  "title": "A Query-Aware Multi-Path Knowledge Graph Fusion Approach for Enhancing Retrieval-Augmented Generation in Large Language Models",
+  "file": "2507.16826v1.pdf"
+ },
+ {
+  "key": "P2404_08189",
+  "arxiv_id": "2404.08189v1",
+  "title": "Reducing hallucination in structured outputs via Retrieval-Augmented Generation",
+  "file": "2404.08189v1.pdf"
+ },
+ {
+  "key": "P2608_11030",
+  "arxiv_id": "2608.11030v1",
+  "title": "Self-Knowledge Retrieval Augmented Generation Framework for Patent Matching",
+  "file": "2608.11030v1.pdf"
+ },
+ {
+  "key": "P2506_10844",
+  "arxiv_id": "2506.10844v1",
+  "title": "CIIR@LiveRAG 2025: Optimizing Multi-Agent Retrieval Augmented Generation through Self-Training",
+  "file": "2506.10844v1.pdf"
+ },
+ {
+  "key": "P2408_07425",
+  "arxiv_id": "2408.07425v1",
+  "title": "Exploring Retrieval Augmented Generation in Arabic",
+  "file": "2408.07425v1.pdf"
+ }
+]

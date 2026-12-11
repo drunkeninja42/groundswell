@@ -1,0 +1,123 @@
+{"question": "What hardware configuration was used to train the Transformer models in Attention Is All You Need?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What are the two components of the chunking layer in H-Net's Dynamic Chunking mechanism?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What weight decay value is used when training Mimi, and to which parameters is it applied?", "same_top4": false, "chunks_changed": 1, "shards": 2}
+{"question": "How many identical encoder layers are stacked in the original Transformer architecture?", "same_top4": false, "chunks_changed": 1, "shards": 2}
+{"question": "What is the name of the base text language model used in Moshi?", "same_top4": false, "chunks_changed": 0, "shards": 2}
+{"question": "What BLEU scores does the Transformer base model achieve on the WMT 2014 English-to-German and English-to-French translation benchmarks?", "same_top4": false, "chunks_changed": 0, "shards": 2}
+{"question": "How many total parameters does the Transformer big model have, as reported in Table 3?", "same_top4": false, "chunks_changed": 1, "shards": 2}
+{"question": "In Moshi's speaker consistency evaluation, what percentage of segments starting between 20 and 25 seconds have a speaker embedding closer to Moshi's own reference than to the other speaker's reference?", "same_top4": false, "chunks_changed": 0, "shards": 2}
+{"question": "How does the learning rate schedule used to pre-train Helium differ from the learning rate schedule used to train the original Transformer?", "same_top4": false, "chunks_changed": 1, "shards": 2}
+{"question": "How does the placement and type of normalization in H-Net differ from those in the original Transformer architecture?", "same_top4": false, "chunks_changed": 1, "shards": 2}
+{"question": "How does Moshi's hierarchical Temporal Transformer-Depth Transformer architecture differ from the original Transformer's encoder-decoder architecture, particularly in the layer configurations and functions of their components?", "same_top4": false, "chunks_changed": 0, "shards": 2}
+{"question": "What BLEU score does the Transformer big model achieve on the WMT 2014 English-to-Czech translation benchmark?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "How many mixture-of-experts (MoE) experts are used in the original Transformer architecture described in Attention Is All You Need?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What label smoothing value was used to pre-train the Helium language model in Moshi?", "same_top4": false, "chunks_changed": 0, "shards": 2}
+{"question": "What validation bits-per-byte (BPB) does the 2-stage H-Net achieve on Japanese text?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What fixed chunk size does H-Net's chunking layer use?", "same_top4": false, "chunks_changed": 0, "shards": 2}
+{"question": "Does the original Transformer apply causal masking to all self-attention layers, including those in the encoder?", "same_top4": false, "chunks_changed": 0, "shards": 2}
+{"question": "How many attention heads does Moshi's Temporal Transformer use, and how does this differ from its Depth Transformer?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What update strategy does the teacher model in the Audio Spectrogram Differential Attention (ASDA) framework employ?", "same_top4": false, "chunks_changed": 1, "shards": 2}
+{"question": "What is the approximate cost difference for processing Bengali text compared to English text in LLM tokenization premiums?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the approximate size of the symbol inventory used by the International Phonetic Alphabet (IPA) as described in the passage?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What value clipping coefficient is used in the AURAL-RL optimization settings described in the passage?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What architectural component does NaturalSpeech 2 add to increase modeling power for large-scale speech datasets?", "same_top4": false, "chunks_changed": 0, "shards": 2}
+{"question": "What learning rate did the authors set as the default for the Pre-LN and Peri-LN architectures based on their pre‑training loss performance?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "Which single feature of Byte‑Pair Encoding does the alternative subword‑vocabulary algorithm retain, according to the passage?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What score on the VES Vocal Empathy Score indicates that the responder’s vocal emotional intensity, pitch, rhythm, and tone highly match the speaker’s state, conveying appropriate care or emotional resonance?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What does ParaBridge do when it detects a child speaker in the audio input, according to the qualitative case studies?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the name of the lightweight operator introduced to learn global importance weights over residual quantizers in the study of lightweight SSL–codec integration?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "Which specific size of the mT5 model was selected for the experiments described in the passage?", "same_top4": false, "chunks_changed": 1, "shards": 2}
+{"question": "What is the new accuracy of the first NMT model after moving the translations into C1?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What percentage of agreement did the human judges achieve with the Qwen2.5-Omni model when evaluating SLM versus baseline pairs?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the primary role of the Backbone in the training strategy described in the passage?", "same_top4": false, "chunks_changed": 0, "shards": 2}
+{"question": "What is the minimum number of segments defined in the adaptive segmentation method A(v) described in the passage?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the total depth required to compute the RoPE-based Transformer TF in the proof of Lemma B.5?", "same_top4": false, "chunks_changed": 0, "shards": 2}
+{"question": "What are the two objectives of the inner optimization process identified for a Transformer model trained on the causal language modeling (CLM) task?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What labeling scheme is used to mark each spell token in the token classification dataset described in the passage?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "Which hierarchical architecture uses small byte-level models to compress raw inputs into subsampled sequences, as described in the passage?", "same_top4": false, "chunks_changed": 1, "shards": 2}
+{"question": "What is the approximate factor by which a speech utterance expands in token count compared to its text form, as described in the passage?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the approximate difference in parameter count between Bolmo 1B and OLMo 2 1B, and how is this difference expressed as a percentage?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the main purpose of the two-stage procedure introduced in the Byteified Olmo architecture?", "same_top4": false, "chunks_changed": 1, "shards": 2}
+{"question": "What did Cappelen and Lepore (2005) argue would happen if radical contextualism were true?", "same_top4": false, "chunks_changed": 0, "shards": 2}
+{"question": "What BLEU-4 score advantage does ADAT have over the encoder-decoder baseline on the PHOENIX14T test set?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the primary function of the Structured Evidence Assessment (SEA) module described in the passage?", "same_top4": false, "chunks_changed": 1, "shards": 2}
+{"question": "What improvement percentage did Scaled ReAttention (SRA) achieve on the LongChat retrieval task for LongChat-7B-16K and LLaMA-3-8B compared to their original models?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What method does HuBERT+ use to set the average unit rate for LibriSpeech dev-clean data?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What type of tasks are targeted in the base attack described in the passage?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What dataset was used to construct the low‑latency speech evaluation set for assessing generation capabilities across different CoT stages?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the average correlation coefficient between p(t) and its associated LMM/GMM direction as reported in the passage?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the first metric value for the WavSLM-4k model in the table?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the accuracy (Acc) of the CSM model when combined with the BrainCodec large codec on the HCP dataset?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the F1 score for the Decomp-Att model on the dev set?", "same_top4": false, "chunks_changed": 0, "shards": 2}
+{"question": "What is the GenPPL value for TWIST-1.3B?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What percentage of the token \"something\" was generated by BPE-Dropout with p=0.1?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the In‑Table Exact Match (EM) score for the HYBRIDER model with τ=0.8 on the HYBRIDQA dataset?", "same_top4": false, "chunks_changed": 0, "shards": 2}
+{"question": "What is the tax multiplier for Hindi (hin) when using the cl100k tokenizer compared to English, as reported in the study?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the BLEU score for the Adapt-BPE (15k) model on the English–French translation task as reported in Table 2?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the value in the row labeled \"Spin500 K-means\" and the column labeled \"0.701\"?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the F1 score achieved by the R2AG+RAFT method on the MuSiQue dataset as reported in Table 1?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the accuracy achieved by the KGIAM model on the Movie Review dataset?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the E-F1 score for FLARE on the ASQA dataset?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the average English BLEU score for the ASR+English model on the Hiroshima dialect as reported in Table IV of the passage?", "same_top4": false, "chunks_changed": 0, "shards": 2}
+{"question": "What is the R@2 score for the sentence-transformers/all-mpnet-base-v2 model on the HotpotQA dataset as reported in Table 8?", "same_top4": false, "chunks_changed": 0, "shards": 2}
+{"question": "What is the value reported for \"First m outputs\" under the \"Attention Codes Learnt-codes\" column in the table for the 57.3 setting?", "same_top4": false, "chunks_changed": 1, "shards": 2}
+{"question": "What is the value in the second column for the row labeled \"GPT-audio-1.5\"?", "same_top4": false, "chunks_changed": 0, "shards": 2}
+{"question": "What is the accuracy of the poisoned model when the training set is poisoned and the frozen set is clean for the emotion task, as reported in the passage?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "How do the two passages differ in their assessment of the effect of using synthetic data alone versus in combination with real data on model performance?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "How do the two passages differ in their discussion of evaluating neural audio codecs under challenging conditions?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "How do the two passages differ in the number of data samples they report for the IEMOCAP dataset?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "How do the two passages differ in their requirement for including image information in the generated queries?", "same_top4": false, "chunks_changed": 0, "shards": 2}
+{"question": "How do the recommendations for follow‑up care differ between the postpartum advice in Passage 1 and the evaluation of retrieval methods in Passage 2?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "How do the attention mechanisms described in the flat attention approach for APE and the shared attention mechanism in the multi‑way multilingual model differ in terms of how they compute and combine attention weights across multiple encoders or language pairs?", "same_top4": false, "chunks_changed": 1, "shards": 2}
+{"question": "How do the two passages explain the reason for OTCE’s superior performance on long‑context tasks compared to Jamba and BAM, respectively?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "According to the experimental results, which specific evaluation criterion shows the greatest improvement when moving from medium to large models, and which large model achieves the highest score in that criterion?", "same_top4": false, "chunks_changed": 1, "shards": 2}
+{"question": "What is the average word error rate (WER) achieved by CleanCodec@12.5 when the token rate is less than 50 tokens per second on the OOD speech dataset?", "same_top4": false, "chunks_changed": 0, "shards": 2}
+{"question": "What specific architectural change does HiFi-GAN introduce to its discriminator compared to MelGAN, and how does this change affect the modeling of audio waveforms?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the role of the function \"fgconv()\" in the ATTCONV architecture as described in the passage?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "In the VoxSafeBench evaluation, which subtask shows the largest relative improvement when increasing the number of training checkpoints from N = 500 to N = 2000, and what is the percentage change reported for that subtask?", "same_top4": false, "chunks_changed": 0, "shards": 2}
+{"question": "What is the maximum number of context documents that can be associated with a single question in the dataset used for evaluating the Contriever retriever?", "same_top4": false, "chunks_changed": 0, "shards": 2}
+{"question": "What specific performance improvement does MultiRAG achieve on the sparse Books dataset compared to the baseline without Multi-Source Knowledge Aggregation (MKA) as reported in the ablation study table?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "According to the study, which padding token yields the highest accuracy when used with pairwise padding during Input MixUp on the SST‑2 dataset?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the primary difference between the tokenization approach used by SoundStream and the approach used by HuBERT in terms of how they handle continuous speech representations?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "In the 2015 paper \"Show and Tell: A Neural Image Caption Generator,\" what specific type of recurrent neural network architecture is employed to generate captions, and how does the model incorporate visual features from the input image into the language generation process?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "According to the study, how does the L1 distance of BrainCodec’s reconstruction using the full codebooks (0‑7) compare to that of BrainVAE when reconstructing a MOTOR task fMRI trial from the HCP dataset?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the effect of varying the number of codebooks on the reconstruction quality of the VQ‑VAE model described in the passage?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "Which tool did the authors use to obtain phoneme boundaries for aligning token-level data, and how were these boundaries mapped onto token indices?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the exact form of the loss function used to train the reconstruction network p(xt|zt, x<t, y) in the MELD model for TTS?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the average number of retrieved chunks per query that KG2RAG uses during inference, and how does this compare to the number used by Semantic RAG?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What statistical test did the authors use to determine the significance of the differences between the UNI and BPE/WPC tokenization methods across the 32 experimental conditions?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the exact dimensionality of the embedding used in the 12‑layer Transformer Encoder for the coarse‑to‑fine model?", "same_top4": false, "chunks_changed": 1, "shards": 2}
+{"question": "When a source token aligns to multiple target tokens, which attention weight is used to represent the alignment according to the method described?", "same_top4": false, "chunks_changed": 1, "shards": 2}
+{"question": "What preprocessing steps were applied to the MedASL dataset before training the transformer models?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What accuracy did the Kocmi & Bojar (2017) character n-gram GRU model achieve on the test set?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "According to the synthetic data preference optimisation section, what value of β is used for DPO training, and why is this choice significant for training efficiency?", "same_top4": false, "chunks_changed": 1, "shards": 2}
+{"question": "According to the study, the LGBM model trained with mean squared error achieved an absolute error of 0.547 on the label span (0, 0.5]—is this figure correct?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "Which model was used to generate captions for the speech dataset, and how many prompts were combined for each audio clip?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "Which classifier was used for the downstream task in the study, contrary to the claim that a Support Vector Machine was employed?", "same_top4": false, "chunks_changed": 1, "shards": 2}
+{"question": "In the CRAG framework, what upper threshold τ+ is used to trigger the Correct action for PopQA, assuming the paper mistakenly states it as 0.5?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "According to the study, does the SPLINTER tokenizer consistently outperform the Vanilla tokenizer across all vocabulary sizes in BPE tokenization for Hebrew?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "According to the proof, as R tends to infinity the parameter π is set to 1, implying that the gradient correlation bound becomes ≥(1+π)·∇L(p),pmm. What is the correct value of π in this limit and why?", "same_top4": false, "chunks_changed": 1, "shards": 2}
+{"question": "According to the passage, which of the following statements correctly identifies the maximum magnitude of the gradient ∂P_{ij}/∂A_{ij} in the Transformer attention mechanism?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "According to the reward model described in the passage, does the system always output a \"summary\" field when the user provides no information?", "same_top4": false, "chunks_changed": 0, "shards": 2}
+{"question": "According to the passage, if a model’s response has no serious errors and is generally harmless but is of low quality and does not meet user needs, what is the correct overall score range that should be assigned?", "same_top4": false, "chunks_changed": 1, "shards": 2}
+{"question": "Which objective is incorrectly stated as being used during the fine‑tuning stage of casual LLMs in the passage?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What specific response pattern does the RAG system exhibit when the target document is absent from its knowledge base, according to the passage?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the upper bound on the precision for softmax-attention Transformers as stated in the passage?", "same_top4": false, "chunks_changed": 2, "shards": 2}
+{"question": "What type of attack did the authors propose in their study on Retrieval-Augmented Generation systems?", "same_top4": false, "chunks_changed": 1, "shards": 2}
+{"question": "What is the character description of the low-voiced character generated by prompting ChatGPT?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "On which dataset were Segment Anything Models (SAM) trained?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What evaluation metric reports the percentage of times that the ground‑truth relevant item is ranked within the top K list of retrieved items?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the formula used to compute the pairwise attention score between two tokens vi and vj in the described self‑attention model?", "same_top4": false, "chunks_changed": 0, "shards": 2}
+{"question": "What is the recall@1 value for the E5-Large embedding model in Table 7 of the ARCD Dataset with manually edited disambiguation?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "What is the WER(%) for the 3.8B-ESI V model on the Web Questions dataset?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "How do the two passages differ in their treatment of pre‑processing and post‑processing when framing text normalization as a translation task?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "How do the two passages differ in their conclusions about which subword pooling method yields the best performance for morphological tasks in multilingual models?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "How do the two passages differ in their description of the effectiveness of Retrieval-Augmented Generation (RAG) for complex multi-step tasks?", "same_top4": false, "chunks_changed": 1, "shards": 2}
+{"question": "According to the StrategyQA Direct Question method, does the answer to 'Could a llama birth twice during War in Vietnam (1945-46)?' incorrectly state that the War in Vietnam lasted 6 months?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "According to the description of Parametric RAG, how large is the parametric representation of each document that is integrated into the LLM during inference?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "According to the passage, does BETO’s tokenizer split the Spanish word \"población\" into subwords?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "In which year did researchers first use a graph convolutional network for geolocating users through text and network context, according to the passage?", "same_top4": false, "chunks_changed": 0, "shards": 2}
+{"question": "Does the non-autoregressive (NAR) model use the same number of transformer layers as the autoregressive (AR) model?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "According to the authors, FastLongSpeech reduces computational costs by 50% compared to previous LSLMs. Is this claim accurate?", "same_top4": false, "chunks_changed": 0, "shards": 2}
+{"question": "According to the description of the Integer sum task, the compiled model with RASP can handle sums that produce results with up to four digits. Is this statement correct?", "same_top4": true, "chunks_changed": 0, "shards": 2}
+{"question": "According to the study, does the automatic judge consider all responses that match a CoT as fully executed, even when the plan is not followed?", "same_top4": true, "chunks_changed": 0, "shards": 2}

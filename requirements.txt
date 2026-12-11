@@ -1,0 +1,15 @@
+httpx
+fastapi
+uvicorn
+pymupdf
+rank_bm25
+fastembed
+pyyaml
+numpy
+python-dotenv
+pytest
+pytest-asyncio
+langgraph==1.2.25
+faiss-cpu==1.16.1
+redis==8.2.0
+fakeredis[lua]==2.41.0

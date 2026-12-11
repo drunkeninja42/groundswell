@@ -1,0 +1,5 @@
+{"candidates": 50, "questions": 123, "top10_kept": 0.8552845528455284, "same_top4": 0.8536585365853658}
+{"candidates": 100, "questions": 123, "top10_kept": 0.9300813008130081, "same_top4": 0.926829268292683}
+{"candidates": 200, "questions": 123, "top10_kept": 0.9723577235772358, "same_top4": 0.975609756097561}
+{"candidates": 400, "questions": 123, "top10_kept": 0.9902439024390244, "same_top4": 0.991869918699187}
+{"candidates": 1000, "questions": 123, "top10_kept": 0.9934959349593496, "same_top4": 1.0}

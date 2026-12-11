@@ -1,0 +1,14 @@
+{"role": "redis", "peak_mb": 13.0, "rss_mb": 12.0, "private_mb": 8.6, "startup_s": 0.5, "free_mb_before": 1457, "embed": "local"}
+{"role": "standin", "peak_mb": 51.5, "rss_mb": 41.7, "private_mb": 37.2, "startup_s": 3.1, "free_mb_before": 1457, "embed": "local"}
+{"role": "embed", "peak_mb": 254.4, "rss_mb": 200.3, "private_mb": 421.4, "startup_s": 3.7, "free_mb_before": 1457, "embed": "local"}
+{"role": "shard", "peak_mb": 274.2, "rss_mb": 270.9, "private_mb": 1378.6, "startup_s": 6.2, "free_mb_before": 1457, "embed": "local"}
+{"role": "worker", "peak_mb": 414.0, "rss_mb": 373.2, "private_mb": 1476.4, "startup_s": 6.7, "free_mb_before": 1457, "embed": "local"}
+{"role": "api", "peak_mb": 59.8, "rss_mb": 54.2, "private_mb": 45.8, "startup_s": 7.1, "free_mb_before": 1457, "embed": "local"}
+{"role": "loadgen", "peak_mb": 49.2, "rss_mb": 41.4, "private_mb": 37.3, "startup_s": 0, "free_mb_before": 1457, "embed": "local"}
+{"role": "redis", "peak_mb": 13.0, "rss_mb": 13.0, "private_mb": 8.6, "startup_s": 0.5, "free_mb_before": 1462, "embed": "remote"}
+{"role": "standin", "peak_mb": 51.5, "rss_mb": 51.5, "private_mb": 37.3, "startup_s": 2.8, "free_mb_before": 1462, "embed": "remote"}
+{"role": "embed", "peak_mb": 254.9, "rss_mb": 223.8, "private_mb": 421.5, "startup_s": 3.1, "free_mb_before": 1462, "embed": "remote"}
+{"role": "shard", "peak_mb": 275.6, "rss_mb": 275.6, "private_mb": 1380.2, "startup_s": 5.5, "free_mb_before": 1462, "embed": "remote"}
+{"role": "worker", "peak_mb": 299.8, "rss_mb": 265.3, "private_mb": 1363.7, "startup_s": 5.5, "free_mb_before": 1462, "embed": "remote"}
+{"role": "api", "peak_mb": 59.7, "rss_mb": 59.7, "private_mb": 45.6, "startup_s": 5.9, "free_mb_before": 1462, "embed": "remote"}
+{"role": "loadgen", "peak_mb": 49.2, "rss_mb": 47.5, "private_mb": 35.9, "startup_s": 0, "free_mb_before": 1462, "embed": "remote"}

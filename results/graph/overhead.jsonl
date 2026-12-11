@@ -1,0 +1,4 @@
+{"path": "answered", "engine": "plain", "n": 500, "p50_ms": 0.087, "p95_ms": 0.102}
+{"path": "answered", "engine": "graph", "n": 500, "p50_ms": 5.434, "p95_ms": 9.521}
+{"path": "redraft_pass", "engine": "plain", "n": 500, "p50_ms": 0.216, "p95_ms": 0.3}
+{"path": "redraft_pass", "engine": "graph", "n": 500, "p50_ms": 8.155, "p95_ms": 15.964}

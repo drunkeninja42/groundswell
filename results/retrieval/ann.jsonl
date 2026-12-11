@@ -1,0 +1,15 @@
+{"data": "real corpus", "vectors": 10934, "queries": 123, "index": "flat", "build_s": 0.36, "latency": {"n": 122, "p50_ms": 2.83, "p95_ms": 3.6}, "recall_at_10": 1.0}
+{"data": "real corpus", "vectors": 10934, "queries": 123, "index": "hnsw", "hnsw_m": 32, "ef_search": 16, "build_s": 0.68, "latency": {"n": 122, "p50_ms": 0.14, "p95_ms": 0.18}, "recall_at_10": 0.9284552845528455}
+{"data": "real corpus", "vectors": 10934, "queries": 123, "index": "hnsw", "hnsw_m": 32, "ef_search": 64, "build_s": 0.68, "latency": {"n": 122, "p50_ms": 0.31, "p95_ms": 0.44}, "recall_at_10": 0.991869918699187}
+{"data": "real corpus", "vectors": 10934, "queries": 123, "index": "hnsw", "hnsw_m": 32, "ef_search": 256, "build_s": 0.68, "latency": {"n": 122, "p50_ms": 1.02, "p95_ms": 1.41}, "recall_at_10": 0.9983739837398374}
+{"data": "real corpus", "vectors": 10934, "queries": 123, "index": "hnsw", "hnsw_m": 32, "ef_search": 1024, "build_s": 0.68, "latency": {"n": 122, "p50_ms": 4.5, "p95_ms": 5.86}, "recall_at_10": 1.0}
+{"data": "synthetic, corpus-like", "vectors": 100000, "queries": 123, "index": "flat", "build_s": 3.08, "latency": {"n": 122, "p50_ms": 22.01, "p95_ms": 39.09}, "recall_at_10": 1.0}
+{"data": "synthetic, corpus-like", "vectors": 100000, "queries": 123, "index": "hnsw", "hnsw_m": 32, "ef_search": 16, "build_s": 15.27, "latency": {"n": 122, "p50_ms": 0.21, "p95_ms": 0.36}, "recall_at_10": 0.802439024390244}
+{"data": "synthetic, corpus-like", "vectors": 100000, "queries": 123, "index": "hnsw", "hnsw_m": 32, "ef_search": 64, "build_s": 15.27, "latency": {"n": 122, "p50_ms": 0.56, "p95_ms": 1.6}, "recall_at_10": 0.9463414634146341}
+{"data": "synthetic, corpus-like", "vectors": 100000, "queries": 123, "index": "hnsw", "hnsw_m": 32, "ef_search": 256, "build_s": 15.27, "latency": {"n": 122, "p50_ms": 1.59, "p95_ms": 2.67}, "recall_at_10": 0.9983739837398374}
+{"data": "synthetic, corpus-like", "vectors": 100000, "queries": 123, "index": "hnsw", "hnsw_m": 32, "ef_search": 1024, "build_s": 15.27, "latency": {"n": 122, "p50_ms": 5.85, "p95_ms": 9.21}, "recall_at_10": 1.0}
+{"data": "synthetic, random", "vectors": 100000, "queries": 200, "index": "flat", "build_s": 4.64, "latency": {"n": 199, "p50_ms": 23.26, "p95_ms": 28.36}, "recall_at_10": 1.0}
+{"data": "synthetic, random", "vectors": 100000, "queries": 200, "index": "hnsw", "hnsw_m": 32, "ef_search": 16, "build_s": 43.12, "latency": {"n": 199, "p50_ms": 0.41, "p95_ms": 2.42}, "recall_at_10": 0.235}
+{"data": "synthetic, random", "vectors": 100000, "queries": 200, "index": "hnsw", "hnsw_m": 32, "ef_search": 64, "build_s": 43.12, "latency": {"n": 199, "p50_ms": 1.15, "p95_ms": 1.56}, "recall_at_10": 0.295}
+{"data": "synthetic, random", "vectors": 100000, "queries": 200, "index": "hnsw", "hnsw_m": 32, "ef_search": 256, "build_s": 43.12, "latency": {"n": 199, "p50_ms": 3.6, "p95_ms": 6.01}, "recall_at_10": 0.481}
+{"data": "synthetic, random", "vectors": 100000, "queries": 200, "index": "hnsw", "hnsw_m": 32, "ef_search": 1024, "build_s": 43.12, "latency": {"n": 199, "p50_ms": 13.32, "p95_ms": 16.19}, "recall_at_10": 0.828}

@@ -1,0 +1,16 @@
+{"max_wait_ms": 5, "kind": "capacity", "texts": "questions", "max_batch": 1, "n": 512, "rounds": 3, "per_s": 47.6}
+{"max_wait_ms": 5, "kind": "capacity", "texts": "questions", "max_batch": 4, "n": 512, "rounds": 3, "per_s": 58.1}
+{"max_wait_ms": 5, "kind": "capacity", "texts": "questions", "max_batch": 16, "n": 512, "rounds": 3, "per_s": 42.9}
+{"max_wait_ms": 5, "kind": "capacity", "texts": "questions", "max_batch": 64, "n": 512, "rounds": 3, "per_s": 35.8}
+{"max_wait_ms": 5, "kind": "capacity", "texts": "one length", "max_batch": 1, "n": 512, "rounds": 3, "per_s": 74.1}
+{"max_wait_ms": 5, "kind": "capacity", "texts": "one length", "max_batch": 4, "n": 512, "rounds": 3, "per_s": 78.3}
+{"max_wait_ms": 5, "kind": "capacity", "texts": "one length", "max_batch": 16, "n": 512, "rounds": 3, "per_s": 110.9}
+{"max_wait_ms": 5, "kind": "capacity", "texts": "one length", "max_batch": 64, "n": 512, "rounds": 3, "per_s": 98.2}
+{"max_wait_ms": 5, "kind": "open_loop", "max_batch": 1, "load_share": 0.5, "rate_per_s": 23.8, "n": 600, "p50_ms": 37.9, "p95_ms": 187.0, "p99_ms": 302.6, "mean_batch": 1}
+{"max_wait_ms": 5, "kind": "open_loop", "max_batch": 4, "load_share": 0.5, "rate_per_s": 23.8, "n": 600, "p50_ms": 59.7, "p95_ms": 123.5, "p99_ms": 187.8, "mean_batch": 1.5}
+{"max_wait_ms": 5, "kind": "open_loop", "max_batch": 16, "load_share": 0.5, "rate_per_s": 23.8, "n": 600, "p50_ms": 62.6, "p95_ms": 177.7, "p99_ms": 212.5, "mean_batch": 1.6}
+{"max_wait_ms": 5, "kind": "open_loop", "max_batch": 64, "load_share": 0.5, "rate_per_s": 23.8, "n": 600, "p50_ms": 61.4, "p95_ms": 157.0, "p99_ms": 206.6, "mean_batch": 1.6}
+{"max_wait_ms": 5, "kind": "open_loop", "max_batch": 1, "load_share": 2.0, "rate_per_s": 95.3, "n": 600, "p50_ms": 3375.3, "p95_ms": 6112.0, "p99_ms": 6351.2, "mean_batch": 1}
+{"max_wait_ms": 5, "kind": "open_loop", "max_batch": 4, "load_share": 2.0, "rate_per_s": 95.3, "n": 600, "p50_ms": 2841.2, "p95_ms": 5657.4, "p99_ms": 5892.8, "mean_batch": 4.0}
+{"max_wait_ms": 5, "kind": "open_loop", "max_batch": 16, "load_share": 2.0, "rate_per_s": 95.3, "n": 600, "p50_ms": 4534.1, "p95_ms": 8606.8, "p99_ms": 9160.9, "mean_batch": 15.4}
+{"max_wait_ms": 5, "kind": "open_loop", "max_batch": 64, "load_share": 2.0, "rate_per_s": 95.3, "n": 600, "p50_ms": 6346.1, "p95_ms": 11652.5, "p99_ms": 11962.7, "mean_batch": 50}
